@@ -1,6 +1,9 @@
 # TYMS and 5-FU: visual storytelling with NCI-60
 
 [![CI](https://github.com/muj-badr/oncology-tyms-5fu-visualization/actions/workflows/ci.yml/badge.svg)](https://github.com/muj-badr/oncology-tyms-5fu-visualization/actions/workflows/ci.yml)
+[![Open the dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://oncology-tyms-5fu-visualization.streamlit.app/)
+
+**Live dashboard:** [oncology-tyms-5fu-visualization.streamlit.app](https://oncology-tyms-5fu-visualization.streamlit.app/)
 
 Does baseline **TYMS expression** explain **fluorouracil (5-FU) sensitivity** across the
 NCI-60 cancer cell-line panel? This project combines CellMiner transcript expression, drug
