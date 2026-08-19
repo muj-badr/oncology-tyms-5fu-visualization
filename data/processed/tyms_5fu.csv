@@ -1,0 +1,61 @@
+gene,entrez_id,chromosome,cytoband,cell_line,expression_z,cell_key,gene_role,tissue,histology,doubling_time_hours,nsc,drug,fda_status,mechanism,total_experiments,qc_experiments,activity_z
+TYMS,7298,18,18p11.32,BR:BT-549,-1.182,BRBT549,Primary 5-FU pathway target,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.85
+TYMS,7298,18,18p11.32,BR:HS 578T,-0.52,BRHS578T,Primary 5-FU pathway target,Breast,Carcinosarcoma-mammary gland; breast,53.8,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-1.31
+TYMS,7298,18,18p11.32,BR:MCF7,-1.596,BRMCF7,Primary 5-FU pathway target,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,1.34
+TYMS,7298,18,18p11.32,BR:MDA-MB-231,1.373,BRMDAMB231,Primary 5-FU pathway target,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-1.84
+TYMS,7298,18,18p11.32,BR:T-47D,-2.432,BRT47D,Primary 5-FU pathway target,Breast,infiltrating ductal carcinoma,45.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.42
+TYMS,7298,18,18p11.32,CNS:SF-268,0.69,CNSSF268,Primary 5-FU pathway target,Central nervous system,"Glioblastoma, ud",33.1,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.45
+TYMS,7298,18,18p11.32,CNS:SF-295,0.414,CNSSF295,Primary 5-FU pathway target,Central nervous system,"Glioblastoma, ud",29.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.4
+TYMS,7298,18,18p11.32,CNS:SF-539,-1.154,CNSSF539,Primary 5-FU pathway target,Central nervous system,Glial cell neoplasm,35.4,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,1.67
+TYMS,7298,18,18p11.32,CNS:SNB-19,1.207,CNSSNB19,Primary 5-FU pathway target,Central nervous system,"Glioblastoma, ud",34.6,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.91
+TYMS,7298,18,18p11.32,CNS:SNB-75,-0.808,CNSSNB75,Primary 5-FU pathway target,Central nervous system,Astrocytoma,62.8,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-1.1
+TYMS,7298,18,18p11.32,CNS:U251,1.053,CNSU251,Primary 5-FU pathway target,Central nervous system,"Glioblastoma,ud",23.8,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.32
+TYMS,7298,18,18p11.32,CO:COLO 205,-1.426,COCOLO205,Primary 5-FU pathway target,Colon,Adenocarcinoma,23.8,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.59
+TYMS,7298,18,18p11.32,CO:HCC-2998,-1.546,COHCC2998,Primary 5-FU pathway target,Colon,carcinoma,31.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,1.75
+TYMS,7298,18,18p11.32,CO:HCT-116,0.59,COHCT116,Primary 5-FU pathway target,Colon,carcinoma-vpd,17.4,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.86
+TYMS,7298,18,18p11.32,CO:HCT-15,0.576,COHCT15,Primary 5-FU pathway target,Colon,Adenocarcinoma p/md,20.6,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.68
+TYMS,7298,18,18p11.32,CO:HT29,-0.38,COHT29,Primary 5-FU pathway target,Colon,Adenocarcinoma-md,19.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.56
+TYMS,7298,18,18p11.32,CO:KM12,-2.169,COKM12,Primary 5-FU pathway target,Colon,Adenocarcinome-pd,23.7,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.34
+TYMS,7298,18,18p11.32,CO:SW-620,-0.924,COSW620,Primary 5-FU pathway target,Colon,Carcinoma-ud,20.4,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.09
+TYMS,7298,18,18p11.32,LE:CCRF-CEM,1.393,LECCRFCEM,Primary 5-FU pathway target,Leukemia,ALL,26.7,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.03
+TYMS,7298,18,18p11.32,LE:HL-60(TB),1.242,LEHL60,Primary 5-FU pathway target,Leukemia,Pro myelocytic leukemia,28.6,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.56
+TYMS,7298,18,18p11.32,LE:K-562,0.444,LEK562,Primary 5-FU pathway target,Leukemia,CML,19.6,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.26
+TYMS,7298,18,18p11.32,LE:MOLT-4,0.917,LEMOLT4,Primary 5-FU pathway target,Leukemia,ALL (cells were taken when patient was in relapse),27.9,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.31
+TYMS,7298,18,18p11.32,LE:RPMI-8226,0.056,LERPMI8226,Primary 5-FU pathway target,Leukemia,Myeloma,33.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.98
+TYMS,7298,18,18p11.32,LE:SR,1.049,LESR,Primary 5-FU pathway target,Leukemia,Lymphoma,28.7,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,1.28
+TYMS,7298,18,18p11.32,ME:LOX IMVI,0.418,MELOXIMVI,Primary 5-FU pathway target,Melanoma,Malignant amelanotic melanoma,20.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.65
+TYMS,7298,18,18p11.32,ME:M14,0.583,MEM14,Primary 5-FU pathway target,Melanoma,Melanotic melanoma,26.3,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.35
+TYMS,7298,18,18p11.32,ME:MALME-3M,-0.175,MEMALME3M,Primary 5-FU pathway target,Melanoma,Malignant melanotic melanoma,46.2,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.19
+TYMS,7298,18,18p11.32,ME:MDA-MB-435,0.653,MEMDAMB435,Primary 5-FU pathway target,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.39
+TYMS,7298,18,18p11.32,ME:MDA-N,1.071,MEMDAN,Primary 5-FU pathway target,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.44
+TYMS,7298,18,18p11.32,ME:SK-MEL-2,0.543,MESKMEL2,Primary 5-FU pathway target,Melanoma,Malignant melanotic melanoma,45.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-1.76
+TYMS,7298,18,18p11.32,ME:SK-MEL-28,-0.518,MESKMEL28,Primary 5-FU pathway target,Melanoma,Malignant melanotic melanoma,35.1,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.25
+TYMS,7298,18,18p11.32,ME:SK-MEL-5,0.238,MESKMEL5,Primary 5-FU pathway target,Melanoma,Malignant melanotic melanoma,25.2,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.27
+TYMS,7298,18,18p11.32,ME:UACC-257,0.351,MEUACC257,Primary 5-FU pathway target,Melanoma,Melanotic melanoma,38.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.81
+TYMS,7298,18,18p11.32,ME:UACC-62,-0.067,MEUACC62,Primary 5-FU pathway target,Melanoma,Melanotic melanoma,31.3,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.18
+TYMS,7298,18,18p11.32,LC:A549/ATCC,-0.555,LCA549,Primary 5-FU pathway target,Non-small cell lung,Adenocarcinoma-p/md,22.9,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,1.21
+TYMS,7298,18,18p11.32,LC:EKVX,-1.538,LCEKVX,Primary 5-FU pathway target,Non-small cell lung,Adenocarcinoma-md,43.6,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-1.7
+TYMS,7298,18,18p11.32,LC:HOP-62,1.181,LCHOP62,Primary 5-FU pathway target,Non-small cell lung,adenocarcinoma-ud,39,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.35
+TYMS,7298,18,18p11.32,LC:HOP-92,-1.053,LCHOP92,Primary 5-FU pathway target,Non-small cell lung,Large cell-ud,79.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-1.08
+TYMS,7298,18,18p11.32,LC:NCI-H226,-0.143,LCNCIH226,Primary 5-FU pathway target,Non-small cell lung,Squamous cell carcinoma-vpd,61,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-1.45
+TYMS,7298,18,18p11.32,LC:NCI-H23,1.237,LCNCIH23,Primary 5-FU pathway target,Non-small cell lung,Adenocarcinoma-ud,33.4,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.37
+TYMS,7298,18,18p11.32,LC:NCI-H322M,-1.608,LCNCIH322M,Primary 5-FU pathway target,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.26
+TYMS,7298,18,18p11.32,LC:NCI-H460,-0.381,LCNCIH460,Primary 5-FU pathway target,Non-small cell lung,Large Cell Carcinoma-ud,17.8,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,1.55
+TYMS,7298,18,18p11.32,LC:NCI-H522,0.402,LCNCIH522,Primary 5-FU pathway target,Non-small cell lung,Adenocarcinoma-vpd,38.2,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.15
+TYMS,7298,18,18p11.32,OV:IGROV1,0.2,OVIGROV1,Primary 5-FU pathway target,Ovarian,Cystoadenocarcinoma-pd,31,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.23
+TYMS,7298,18,18p11.32,OV:NCI/ADR-RES,-0.118,OVNCIADRRES,Primary 5-FU pathway target,Ovarian,Adenocarinoma,34,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.06
+TYMS,7298,18,18p11.32,OV:OVCAR-3,-0.268,OVOVCAR3,Primary 5-FU pathway target,Ovarian,Adenocarcinoma-md,34.7,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.07
+TYMS,7298,18,18p11.32,OV:OVCAR-4,-0.722,OVOVCAR4,Primary 5-FU pathway target,Ovarian,Adenocarcinoma-md,41.4,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.68
+TYMS,7298,18,18p11.32,OV:OVCAR-5,0.7,OVOVCAR5,Primary 5-FU pathway target,Ovarian,Adenocarcinoma-wd,48.8,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-1.04
+TYMS,7298,18,18p11.32,OV:OVCAR-8,0.394,OVOVCAR8,Primary 5-FU pathway target,Ovarian,Carcinoma-ud,26.1,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.22
+TYMS,7298,18,18p11.32,OV:SK-OV-3,0.316,OVSKOV3,Primary 5-FU pathway target,Ovarian,Adenocarcinoma-vpd,48.7,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.9
+TYMS,7298,18,18p11.32,PR:DU-145,0.761,PRDU145,Primary 5-FU pathway target,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.59
+TYMS,7298,18,18p11.32,PR:PC-3,-0.496,PRPC3,Primary 5-FU pathway target,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.35
+TYMS,7298,18,18p11.32,RE:786-0,0.75,RE7860,Primary 5-FU pathway target,Renal,Adenocarcinoma,22.4,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.39
+TYMS,7298,18,18p11.32,RE:A498,-1.285,REA498,Primary 5-FU pathway target,Renal,Adenocarcinoma,66.8,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.53
+TYMS,7298,18,18p11.32,RE:ACHN,-0.451,REACHN,Primary 5-FU pathway target,Renal,Renal cell carcinoma-p/md,27.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.4
+TYMS,7298,18,18p11.32,RE:CAKI-1,0.341,RECAKI1,Primary 5-FU pathway target,Renal,Clear cell carcinoma,39,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.95
+TYMS,7298,18,18p11.32,RE:RXF 393,-0.48,RERXF393,Primary 5-FU pathway target,Renal,hypernephroma-pd,62.9,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.43
+TYMS,7298,18,18p11.32,RE:SN12C,1.344,RESN12C,Primary 5-FU pathway target,Renal,Renal cell carcinoma-pd,29.5,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-0.09
+TYMS,7298,18,18p11.32,RE:TK-10,0.727,RETK10,Primary 5-FU pathway target,Renal,Renal Spindle cell carcinoma,51.3,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,-1.4
+TYMS,7298,18,18p11.32,RE:UO-31,0.045,REUO31,Primary 5-FU pathway target,Renal,Renal cell carcinoma-vpd,41.7,19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,0.59

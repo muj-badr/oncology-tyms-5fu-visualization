@@ -1,0 +1,421 @@
+nsc,drug,fda_status,mechanism,total_experiments,qc_experiments,cell_line,activity_z,cell_key,tissue
+613327,Gemcitabine,FDA approved,Ds,10,9,BR:MCF7,1.16,BRMCF7,Breast
+740,Methotrexate,FDA approved,Df|DHFR,143,76,BR:MCF7,0.7,BRMCF7,Breast
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,BR:MCF7,0.68,BRMCF7,Breast
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,BR:MCF7,0.7,BRMCF7,Breast
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,BR:MCF7,0.48,BRMCF7,Breast
+63878,Cytarabine,FDA approved,Ds,138,123,BR:MCF7,1.18,BRMCF7,Breast
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,BR:MCF7,1.34,BRMCF7,Breast
+613327,Gemcitabine,FDA approved,Ds,10,9,BR:MDA-MB-231,-1.2,BRMDAMB231,Breast
+740,Methotrexate,FDA approved,Df|DHFR,143,76,BR:MDA-MB-231,-1.22,BRMDAMB231,Breast
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,BR:MDA-MB-231,-1.05,BRMDAMB231,Breast
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,BR:MDA-MB-231,-0.44,BRMDAMB231,Breast
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,BR:MDA-MB-231,-0.31,BRMDAMB231,Breast
+63878,Cytarabine,FDA approved,Ds,138,123,BR:MDA-MB-231,-0.77,BRMDAMB231,Breast
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,BR:MDA-MB-231,-1.84,BRMDAMB231,Breast
+613327,Gemcitabine,FDA approved,Ds,10,9,BR:HS 578T,-1.39,BRHS578T,Breast
+740,Methotrexate,FDA approved,Df|DHFR,143,76,BR:HS 578T,-1.89,BRHS578T,Breast
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,BR:HS 578T,-0.42,BRHS578T,Breast
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,BR:HS 578T,-0.55,BRHS578T,Breast
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,BR:HS 578T,-1.09,BRHS578T,Breast
+63878,Cytarabine,FDA approved,Ds,138,123,BR:HS 578T,-1.05,BRHS578T,Breast
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,BR:HS 578T,-1.31,BRHS578T,Breast
+613327,Gemcitabine,FDA approved,Ds,10,9,BR:BT-549,-0.27,BRBT549,Breast
+740,Methotrexate,FDA approved,Df|DHFR,143,76,BR:BT-549,-0.88,BRBT549,Breast
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,BR:BT-549,0.16,BRBT549,Breast
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,BR:BT-549,-1.44,BRBT549,Breast
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,BR:BT-549,-0.44,BRBT549,Breast
+63878,Cytarabine,FDA approved,Ds,138,123,BR:BT-549,-0.87,BRBT549,Breast
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,BR:BT-549,-0.85,BRBT549,Breast
+613327,Gemcitabine,FDA approved,Ds,10,9,BR:T-47D,-0.69,BRT47D,Breast
+740,Methotrexate,FDA approved,Df|DHFR,143,76,BR:T-47D,-1.16,BRT47D,Breast
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,BR:T-47D,-0.83,BRT47D,Breast
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,BR:T-47D,0.5,BRT47D,Breast
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,BR:T-47D,-0.06,BRT47D,Breast
+63878,Cytarabine,FDA approved,Ds,138,123,BR:T-47D,-0.98,BRT47D,Breast
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,BR:T-47D,-0.42,BRT47D,Breast
+613327,Gemcitabine,FDA approved,Ds,10,9,CNS:SF-268,0.22,CNSSF268,Central nervous system
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CNS:SF-268,0.51,CNSSF268,Central nervous system
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CNS:SF-268,0.63,CNSSF268,Central nervous system
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CNS:SF-268,0.1,CNSSF268,Central nervous system
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CNS:SF-268,0.06,CNSSF268,Central nervous system
+63878,Cytarabine,FDA approved,Ds,138,123,CNS:SF-268,0.33,CNSSF268,Central nervous system
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CNS:SF-268,-0.45,CNSSF268,Central nervous system
+613327,Gemcitabine,FDA approved,Ds,10,9,CNS:SF-295,0.22,CNSSF295,Central nervous system
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CNS:SF-295,0.54,CNSSF295,Central nervous system
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CNS:SF-295,0.65,CNSSF295,Central nervous system
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CNS:SF-295,-0.08,CNSSF295,Central nervous system
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CNS:SF-295,0.13,CNSSF295,Central nervous system
+63878,Cytarabine,FDA approved,Ds,138,123,CNS:SF-295,-0.08,CNSSF295,Central nervous system
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CNS:SF-295,-0.4,CNSSF295,Central nervous system
+613327,Gemcitabine,FDA approved,Ds,10,9,CNS:SF-539,0.66,CNSSF539,Central nervous system
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CNS:SF-539,0.59,CNSSF539,Central nervous system
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CNS:SF-539,0.65,CNSSF539,Central nervous system
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CNS:SF-539,0.42,CNSSF539,Central nervous system
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CNS:SF-539,0.11,CNSSF539,Central nervous system
+63878,Cytarabine,FDA approved,Ds,138,123,CNS:SF-539,-0.35,CNSSF539,Central nervous system
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CNS:SF-539,1.67,CNSSF539,Central nervous system
+613327,Gemcitabine,FDA approved,Ds,10,9,CNS:SNB-19,0.53,CNSSNB19,Central nervous system
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CNS:SNB-19,-0.36,CNSSNB19,Central nervous system
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CNS:SNB-19,0.18,CNSSNB19,Central nervous system
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CNS:SNB-19,-1.93,CNSSNB19,Central nervous system
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CNS:SNB-19,-3.29,CNSSNB19,Central nervous system
+63878,Cytarabine,FDA approved,Ds,138,123,CNS:SNB-19,0.03,CNSSNB19,Central nervous system
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CNS:SNB-19,-0.91,CNSSNB19,Central nervous system
+613327,Gemcitabine,FDA approved,Ds,10,9,CNS:SNB-75,0.6,CNSSNB75,Central nervous system
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CNS:SNB-75,-1.46,CNSSNB75,Central nervous system
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CNS:SNB-75,0.19,CNSSNB75,Central nervous system
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CNS:SNB-75,-0.37,CNSSNB75,Central nervous system
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CNS:SNB-75,-0.11,CNSSNB75,Central nervous system
+63878,Cytarabine,FDA approved,Ds,138,123,CNS:SNB-75,-0.96,CNSSNB75,Central nervous system
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CNS:SNB-75,-1.1,CNSSNB75,Central nervous system
+613327,Gemcitabine,FDA approved,Ds,10,9,CNS:U251,0.37,CNSU251,Central nervous system
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CNS:U251,0.35,CNSU251,Central nervous system
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CNS:U251,0.47,CNSU251,Central nervous system
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CNS:U251,-0.49,CNSU251,Central nervous system
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CNS:U251,-1.09,CNSU251,Central nervous system
+63878,Cytarabine,FDA approved,Ds,138,123,CNS:U251,0.02,CNSU251,Central nervous system
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CNS:U251,-0.32,CNSU251,Central nervous system
+613327,Gemcitabine,FDA approved,Ds,10,9,CO:COLO 205,-0.88,COCOLO205,Colon
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CO:COLO 205,-0.59,COCOLO205,Colon
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CO:COLO 205,0.03,COCOLO205,Colon
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CO:COLO 205,0.05,COCOLO205,Colon
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CO:COLO 205,-0.28,COCOLO205,Colon
+63878,Cytarabine,FDA approved,Ds,138,123,CO:COLO 205,-0.74,COCOLO205,Colon
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CO:COLO 205,0.59,COCOLO205,Colon
+613327,Gemcitabine,FDA approved,Ds,10,9,CO:HCC-2998,-1.06,COHCC2998,Colon
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CO:HCC-2998,0.22,COHCC2998,Colon
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CO:HCC-2998,0.67,COHCC2998,Colon
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CO:HCC-2998,0.23,COHCC2998,Colon
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CO:HCC-2998,0.22,COHCC2998,Colon
+63878,Cytarabine,FDA approved,Ds,138,123,CO:HCC-2998,-0.67,COHCC2998,Colon
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CO:HCC-2998,1.75,COHCC2998,Colon
+613327,Gemcitabine,FDA approved,Ds,10,9,CO:HCT-116,1.0,COHCT116,Colon
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CO:HCT-116,0.69,COHCT116,Colon
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CO:HCT-116,0.62,COHCT116,Colon
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CO:HCT-116,0.41,COHCT116,Colon
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CO:HCT-116,0.59,COHCT116,Colon
+63878,Cytarabine,FDA approved,Ds,138,123,CO:HCT-116,1.05,COHCT116,Colon
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CO:HCT-116,0.86,COHCT116,Colon
+613327,Gemcitabine,FDA approved,Ds,10,9,CO:HCT-15,-0.9,COHCT15,Colon
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CO:HCT-15,0.66,COHCT15,Colon
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CO:HCT-15,-0.39,COHCT15,Colon
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CO:HCT-15,0.04,COHCT15,Colon
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CO:HCT-15,0.09,COHCT15,Colon
+63878,Cytarabine,FDA approved,Ds,138,123,CO:HCT-15,-0.56,COHCT15,Colon
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CO:HCT-15,0.68,COHCT15,Colon
+613327,Gemcitabine,FDA approved,Ds,10,9,CO:HT29,-0.63,COHT29,Colon
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CO:HT29,0.62,COHT29,Colon
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CO:HT29,0.17,COHT29,Colon
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CO:HT29,0.06,COHT29,Colon
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CO:HT29,0.01,COHT29,Colon
+63878,Cytarabine,FDA approved,Ds,138,123,CO:HT29,-0.7,COHT29,Colon
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CO:HT29,0.56,COHT29,Colon
+613327,Gemcitabine,FDA approved,Ds,10,9,CO:KM12,-1.23,COKM12,Colon
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CO:KM12,0.5,COKM12,Colon
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CO:KM12,-1.2,COKM12,Colon
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CO:KM12,-0.22,COKM12,Colon
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CO:KM12,-0.29,COKM12,Colon
+63878,Cytarabine,FDA approved,Ds,138,123,CO:KM12,-1.07,COKM12,Colon
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CO:KM12,0.34,COKM12,Colon
+613327,Gemcitabine,FDA approved,Ds,10,9,CO:SW-620,-0.7,COSW620,Colon
+740,Methotrexate,FDA approved,Df|DHFR,143,76,CO:SW-620,0.58,COSW620,Colon
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,CO:SW-620,-1.39,COSW620,Colon
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,CO:SW-620,-0.18,COSW620,Colon
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,CO:SW-620,-0.16,COSW620,Colon
+63878,Cytarabine,FDA approved,Ds,138,123,CO:SW-620,-0.29,COSW620,Colon
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,CO:SW-620,-0.09,COSW620,Colon
+613327,Gemcitabine,FDA approved,Ds,10,9,LE:CCRF-CEM,0.96,LECCRFCEM,Leukemia
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LE:CCRF-CEM,0.66,LECCRFCEM,Leukemia
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LE:CCRF-CEM,0.59,LECCRFCEM,Leukemia
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LE:CCRF-CEM,0.78,LECCRFCEM,Leukemia
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LE:CCRF-CEM,1.69,LECCRFCEM,Leukemia
+63878,Cytarabine,FDA approved,Ds,138,123,LE:CCRF-CEM,1.53,LECCRFCEM,Leukemia
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LE:CCRF-CEM,0.03,LECCRFCEM,Leukemia
+613327,Gemcitabine,FDA approved,Ds,10,9,LE:HL-60(TB),1.28,LEHL60,Leukemia
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LE:HL-60(TB),0.63,LEHL60,Leukemia
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LE:HL-60(TB),0.44,LEHL60,Leukemia
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LE:HL-60(TB),0.44,LEHL60,Leukemia
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LE:HL-60(TB),0.13,LEHL60,Leukemia
+63878,Cytarabine,FDA approved,Ds,138,123,LE:HL-60(TB),1.1,LEHL60,Leukemia
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LE:HL-60(TB),0.56,LEHL60,Leukemia
+613327,Gemcitabine,FDA approved,Ds,10,9,LE:K-562,-0.1,LEK562,Leukemia
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LE:K-562,0.7,LEK562,Leukemia
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LE:K-562,0.25,LEK562,Leukemia
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LE:K-562,1.53,LEK562,Leukemia
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LE:K-562,0.95,LEK562,Leukemia
+63878,Cytarabine,FDA approved,Ds,138,123,LE:K-562,-0.13,LEK562,Leukemia
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LE:K-562,0.26,LEK562,Leukemia
+613327,Gemcitabine,FDA approved,Ds,10,9,LE:MOLT-4,0.54,LEMOLT4,Leukemia
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LE:MOLT-4,0.6,LEMOLT4,Leukemia
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LE:MOLT-4,0.63,LEMOLT4,Leukemia
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LE:MOLT-4,0.73,LEMOLT4,Leukemia
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LE:MOLT-4,1.3,LEMOLT4,Leukemia
+63878,Cytarabine,FDA approved,Ds,138,123,LE:MOLT-4,1.51,LEMOLT4,Leukemia
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LE:MOLT-4,0.31,LEMOLT4,Leukemia
+613327,Gemcitabine,FDA approved,Ds,10,9,LE:RPMI-8226,-0.24,LERPMI8226,Leukemia
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LE:RPMI-8226,0.38,LERPMI8226,Leukemia
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LE:RPMI-8226,-0.08,LERPMI8226,Leukemia
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LE:RPMI-8226,0.68,LERPMI8226,Leukemia
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LE:RPMI-8226,0.92,LERPMI8226,Leukemia
+63878,Cytarabine,FDA approved,Ds,138,123,LE:RPMI-8226,-1.01,LERPMI8226,Leukemia
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LE:RPMI-8226,0.98,LERPMI8226,Leukemia
+613327,Gemcitabine,FDA approved,Ds,10,9,LE:SR,0.31,LESR,Leukemia
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LE:SR,0.66,LESR,Leukemia
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LE:SR,0.64,LESR,Leukemia
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LE:SR,0.83,LESR,Leukemia
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LE:SR,1.68,LESR,Leukemia
+63878,Cytarabine,FDA approved,Ds,138,123,LE:SR,1.07,LESR,Leukemia
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LE:SR,1.28,LESR,Leukemia
+613327,Gemcitabine,FDA approved,Ds,10,9,ME:LOX IMVI,0.44,MELOXIMVI,Melanoma
+740,Methotrexate,FDA approved,Df|DHFR,143,76,ME:LOX IMVI,0.67,MELOXIMVI,Melanoma
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,ME:LOX IMVI,0.65,MELOXIMVI,Melanoma
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,ME:LOX IMVI,1.48,MELOXIMVI,Melanoma
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,ME:LOX IMVI,1.38,MELOXIMVI,Melanoma
+63878,Cytarabine,FDA approved,Ds,138,123,ME:LOX IMVI,1.07,MELOXIMVI,Melanoma
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,ME:LOX IMVI,0.65,MELOXIMVI,Melanoma
+613327,Gemcitabine,FDA approved,Ds,10,9,ME:MALME-3M,-0.57,MEMALME3M,Melanoma
+740,Methotrexate,FDA approved,Df|DHFR,143,76,ME:MALME-3M,-0.73,MEMALME3M,Melanoma
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,ME:MALME-3M,-1.35,MEMALME3M,Melanoma
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,ME:MALME-3M,0.23,MEMALME3M,Melanoma
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,ME:MALME-3M,-0.01,MEMALME3M,Melanoma
+63878,Cytarabine,FDA approved,Ds,138,123,ME:MALME-3M,-0.09,MEMALME3M,Melanoma
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,ME:MALME-3M,-0.19,MEMALME3M,Melanoma
+613327,Gemcitabine,FDA approved,Ds,10,9,ME:M14,1.38,MEM14,Melanoma
+740,Methotrexate,FDA approved,Df|DHFR,143,76,ME:M14,0.58,MEM14,Melanoma
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,ME:M14,0.63,MEM14,Melanoma
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,ME:M14,1.12,MEM14,Melanoma
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,ME:M14,0.63,MEM14,Melanoma
+63878,Cytarabine,FDA approved,Ds,138,123,ME:M14,1.11,MEM14,Melanoma
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,ME:M14,-0.35,MEM14,Melanoma
+613327,Gemcitabine,FDA approved,Ds,10,9,ME:SK-MEL-2,-1.09,MESKMEL2,Melanoma
+740,Methotrexate,FDA approved,Df|DHFR,143,76,ME:SK-MEL-2,-1.93,MESKMEL2,Melanoma
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,ME:SK-MEL-2,-1.88,MESKMEL2,Melanoma
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,ME:SK-MEL-2,-0.15,MESKMEL2,Melanoma
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,ME:SK-MEL-2,0.14,MESKMEL2,Melanoma
+63878,Cytarabine,FDA approved,Ds,138,123,ME:SK-MEL-2,-1.08,MESKMEL2,Melanoma
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,ME:SK-MEL-2,-1.76,MESKMEL2,Melanoma
+613327,Gemcitabine,FDA approved,Ds,10,9,ME:SK-MEL-28,-1.33,MESKMEL28,Melanoma
+740,Methotrexate,FDA approved,Df|DHFR,143,76,ME:SK-MEL-28,-0.83,MESKMEL28,Melanoma
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,ME:SK-MEL-28,-0.42,MESKMEL28,Melanoma
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,ME:SK-MEL-28,-2.35,MESKMEL28,Melanoma
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,ME:SK-MEL-28,-1.59,MESKMEL28,Melanoma
+63878,Cytarabine,FDA approved,Ds,138,123,ME:SK-MEL-28,-0.48,MESKMEL28,Melanoma
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,ME:SK-MEL-28,-0.25,MESKMEL28,Melanoma
+613327,Gemcitabine,FDA approved,Ds,10,9,ME:SK-MEL-5,-0.12,MESKMEL5,Melanoma
+740,Methotrexate,FDA approved,Df|DHFR,143,76,ME:SK-MEL-5,0.32,MESKMEL5,Melanoma
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,ME:SK-MEL-5,0.62,MESKMEL5,Melanoma
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,ME:SK-MEL-5,-0.37,MESKMEL5,Melanoma
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,ME:SK-MEL-5,-0.86,MESKMEL5,Melanoma
+63878,Cytarabine,FDA approved,Ds,138,123,ME:SK-MEL-5,-0.18,MESKMEL5,Melanoma
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,ME:SK-MEL-5,0.27,MESKMEL5,Melanoma
+613327,Gemcitabine,FDA approved,Ds,10,9,ME:UACC-257,-0.2,MEUACC257,Melanoma
+740,Methotrexate,FDA approved,Df|DHFR,143,76,ME:UACC-257,-0.38,MEUACC257,Melanoma
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,ME:UACC-257,-0.18,MEUACC257,Melanoma
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,ME:UACC-257,-0.43,MEUACC257,Melanoma
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,ME:UACC-257,-0.41,MEUACC257,Melanoma
+63878,Cytarabine,FDA approved,Ds,138,123,ME:UACC-257,-0.69,MEUACC257,Melanoma
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,ME:UACC-257,-0.81,MEUACC257,Melanoma
+613327,Gemcitabine,FDA approved,Ds,10,9,ME:UACC-62,0.43,MEUACC62,Melanoma
+740,Methotrexate,FDA approved,Df|DHFR,143,76,ME:UACC-62,0.62,MEUACC62,Melanoma
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,ME:UACC-62,0.63,MEUACC62,Melanoma
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,ME:UACC-62,0.56,MEUACC62,Melanoma
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,ME:UACC-62,0.61,MEUACC62,Melanoma
+63878,Cytarabine,FDA approved,Ds,138,123,ME:UACC-62,0.58,MEUACC62,Melanoma
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,ME:UACC-62,0.18,MEUACC62,Melanoma
+613327,Gemcitabine,FDA approved,Ds,10,9,ME:MDA-MB-435,0.11,MEMDAMB435,Melanoma
+740,Methotrexate,FDA approved,Df|DHFR,143,76,ME:MDA-MB-435,0.64,MEMDAMB435,Melanoma
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,ME:MDA-MB-435,-0.13,MEMDAMB435,Melanoma
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,ME:MDA-MB-435,0.72,MEMDAMB435,Melanoma
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,ME:MDA-MB-435,0.38,MEMDAMB435,Melanoma
+63878,Cytarabine,FDA approved,Ds,138,123,ME:MDA-MB-435,-0.42,MEMDAMB435,Melanoma
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,ME:MDA-MB-435,0.39,MEMDAMB435,Melanoma
+613327,Gemcitabine,FDA approved,Ds,10,9,ME:MDA-N,-0.03,MEMDAN,Melanoma
+740,Methotrexate,FDA approved,Df|DHFR,143,76,ME:MDA-N,0.68,MEMDAN,Melanoma
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,ME:MDA-N,0.06,MEMDAN,Melanoma
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,ME:MDA-N,0.57,MEMDAN,Melanoma
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,ME:MDA-N,0.27,MEMDAN,Melanoma
+63878,Cytarabine,FDA approved,Ds,138,123,ME:MDA-N,-0.09,MEMDAN,Melanoma
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,ME:MDA-N,0.44,MEMDAN,Melanoma
+613327,Gemcitabine,FDA approved,Ds,10,9,LC:A549/ATCC,0.98,LCA549,Non-small cell lung
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LC:A549/ATCC,0.6,LCA549,Non-small cell lung
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LC:A549/ATCC,0.66,LCA549,Non-small cell lung
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LC:A549/ATCC,-1.08,LCA549,Non-small cell lung
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LC:A549/ATCC,-0.93,LCA549,Non-small cell lung
+63878,Cytarabine,FDA approved,Ds,138,123,LC:A549/ATCC,1.21,LCA549,Non-small cell lung
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LC:A549/ATCC,1.21,LCA549,Non-small cell lung
+613327,Gemcitabine,FDA approved,Ds,10,9,LC:EKVX,-0.91,LCEKVX,Non-small cell lung
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LC:EKVX,-1.47,LCEKVX,Non-small cell lung
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LC:EKVX,-2.34,LCEKVX,Non-small cell lung
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LC:EKVX,-2.41,LCEKVX,Non-small cell lung
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LC:EKVX,-0.42,LCEKVX,Non-small cell lung
+63878,Cytarabine,FDA approved,Ds,138,123,LC:EKVX,-0.93,LCEKVX,Non-small cell lung
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LC:EKVX,-1.7,LCEKVX,Non-small cell lung
+613327,Gemcitabine,FDA approved,Ds,10,9,LC:HOP-62,0.93,LCHOP62,Non-small cell lung
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LC:HOP-62,0.52,LCHOP62,Non-small cell lung
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LC:HOP-62,0.62,LCHOP62,Non-small cell lung
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LC:HOP-62,0.62,LCHOP62,Non-small cell lung
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LC:HOP-62,0.39,LCHOP62,Non-small cell lung
+63878,Cytarabine,FDA approved,Ds,138,123,LC:HOP-62,1.1,LCHOP62,Non-small cell lung
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LC:HOP-62,0.35,LCHOP62,Non-small cell lung
+613327,Gemcitabine,FDA approved,Ds,10,9,LC:HOP-92,-0.33,LCHOP92,Non-small cell lung
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LC:HOP-92,-1.39,LCHOP92,Non-small cell lung
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LC:HOP-92,0.25,LCHOP92,Non-small cell lung
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LC:HOP-92,0.39,LCHOP92,Non-small cell lung
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LC:HOP-92,0.46,LCHOP92,Non-small cell lung
+63878,Cytarabine,FDA approved,Ds,138,123,LC:HOP-92,0.03,LCHOP92,Non-small cell lung
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LC:HOP-92,-1.08,LCHOP92,Non-small cell lung
+613327,Gemcitabine,FDA approved,Ds,10,9,LC:NCI-H226,-0.55,LCNCIH226,Non-small cell lung
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LC:NCI-H226,-1.56,LCNCIH226,Non-small cell lung
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LC:NCI-H226,-1.0,LCNCIH226,Non-small cell lung
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LC:NCI-H226,-1.5,LCNCIH226,Non-small cell lung
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LC:NCI-H226,-0.96,LCNCIH226,Non-small cell lung
+63878,Cytarabine,FDA approved,Ds,138,123,LC:NCI-H226,-0.88,LCNCIH226,Non-small cell lung
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LC:NCI-H226,-1.45,LCNCIH226,Non-small cell lung
+613327,Gemcitabine,FDA approved,Ds,10,9,LC:NCI-H23,1.22,LCNCIH23,Non-small cell lung
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LC:NCI-H23,0.52,LCNCIH23,Non-small cell lung
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LC:NCI-H23,0.6,LCNCIH23,Non-small cell lung
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LC:NCI-H23,0.18,LCNCIH23,Non-small cell lung
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LC:NCI-H23,0.11,LCNCIH23,Non-small cell lung
+63878,Cytarabine,FDA approved,Ds,138,123,LC:NCI-H23,1.06,LCNCIH23,Non-small cell lung
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LC:NCI-H23,0.37,LCNCIH23,Non-small cell lung
+613327,Gemcitabine,FDA approved,Ds,10,9,LC:NCI-H322M,-0.58,LCNCIH322M,Non-small cell lung
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LC:NCI-H322M,-0.36,LCNCIH322M,Non-small cell lung
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LC:NCI-H322M,-0.04,LCNCIH322M,Non-small cell lung
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LC:NCI-H322M,-0.31,LCNCIH322M,Non-small cell lung
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LC:NCI-H322M,-1.6,LCNCIH322M,Non-small cell lung
+63878,Cytarabine,FDA approved,Ds,138,123,LC:NCI-H322M,-1.05,LCNCIH322M,Non-small cell lung
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LC:NCI-H322M,-0.26,LCNCIH322M,Non-small cell lung
+613327,Gemcitabine,FDA approved,Ds,10,9,LC:NCI-H460,1.15,LCNCIH460,Non-small cell lung
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LC:NCI-H460,0.68,LCNCIH460,Non-small cell lung
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LC:NCI-H460,0.67,LCNCIH460,Non-small cell lung
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LC:NCI-H460,-0.11,LCNCIH460,Non-small cell lung
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LC:NCI-H460,0.49,LCNCIH460,Non-small cell lung
+63878,Cytarabine,FDA approved,Ds,138,123,LC:NCI-H460,1.34,LCNCIH460,Non-small cell lung
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LC:NCI-H460,1.55,LCNCIH460,Non-small cell lung
+613327,Gemcitabine,FDA approved,Ds,10,9,LC:NCI-H522,-0.47,LCNCIH522,Non-small cell lung
+740,Methotrexate,FDA approved,Df|DHFR,143,76,LC:NCI-H522,0.01,LCNCIH522,Non-small cell lung
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,LC:NCI-H522,0.39,LCNCIH522,Non-small cell lung
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,LC:NCI-H522,0.65,LCNCIH522,Non-small cell lung
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,LC:NCI-H522,0.32,LCNCIH522,Non-small cell lung
+63878,Cytarabine,FDA approved,Ds,138,123,LC:NCI-H522,-0.24,LCNCIH522,Non-small cell lung
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,LC:NCI-H522,-0.15,LCNCIH522,Non-small cell lung
+613327,Gemcitabine,FDA approved,Ds,10,9,OV:IGROV1,-0.66,OVIGROV1,Ovarian
+740,Methotrexate,FDA approved,Df|DHFR,143,76,OV:IGROV1,0.32,OVIGROV1,Ovarian
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,OV:IGROV1,-1.06,OVIGROV1,Ovarian
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,OV:IGROV1,-0.42,OVIGROV1,Ovarian
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,OV:IGROV1,-1.21,OVIGROV1,Ovarian
+63878,Cytarabine,FDA approved,Ds,138,123,OV:IGROV1,-0.96,OVIGROV1,Ovarian
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,OV:IGROV1,0.23,OVIGROV1,Ovarian
+613327,Gemcitabine,FDA approved,Ds,10,9,OV:OVCAR-3,-1.15,OVOVCAR3,Ovarian
+740,Methotrexate,FDA approved,Df|DHFR,143,76,OV:OVCAR-3,-0.11,OVOVCAR3,Ovarian
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,OV:OVCAR-3,0.15,OVOVCAR3,Ovarian
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,OV:OVCAR-3,1.01,OVOVCAR3,Ovarian
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,OV:OVCAR-3,0.36,OVOVCAR3,Ovarian
+63878,Cytarabine,FDA approved,Ds,138,123,OV:OVCAR-3,-1.05,OVOVCAR3,Ovarian
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,OV:OVCAR-3,-0.07,OVOVCAR3,Ovarian
+613327,Gemcitabine,FDA approved,Ds,10,9,OV:OVCAR-4,-1.39,OVOVCAR4,Ovarian
+740,Methotrexate,FDA approved,Df|DHFR,143,76,OV:OVCAR-4,-1.79,OVOVCAR4,Ovarian
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,OV:OVCAR-4,-1.53,OVOVCAR4,Ovarian
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,OV:OVCAR-4,-0.1,OVOVCAR4,Ovarian
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,OV:OVCAR-4,-0.11,OVOVCAR4,Ovarian
+63878,Cytarabine,FDA approved,Ds,138,123,OV:OVCAR-4,-1.08,OVOVCAR4,Ovarian
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,OV:OVCAR-4,-0.68,OVOVCAR4,Ovarian
+613327,Gemcitabine,FDA approved,Ds,10,9,OV:OVCAR-5,-0.39,OVOVCAR5,Ovarian
+740,Methotrexate,FDA approved,Df|DHFR,143,76,OV:OVCAR-5,-0.36,OVOVCAR5,Ovarian
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,OV:OVCAR-5,-2.18,OVOVCAR5,Ovarian
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,OV:OVCAR-5,-0.27,OVOVCAR5,Ovarian
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,OV:OVCAR-5,0.46,OVOVCAR5,Ovarian
+63878,Cytarabine,FDA approved,Ds,138,123,OV:OVCAR-5,-0.27,OVOVCAR5,Ovarian
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,OV:OVCAR-5,-1.04,OVOVCAR5,Ovarian
+613327,Gemcitabine,FDA approved,Ds,10,9,OV:OVCAR-8,1.12,OVOVCAR8,Ovarian
+740,Methotrexate,FDA approved,Df|DHFR,143,76,OV:OVCAR-8,0.64,OVOVCAR8,Ovarian
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,OV:OVCAR-8,0.63,OVOVCAR8,Ovarian
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,OV:OVCAR-8,0.35,OVOVCAR8,Ovarian
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,OV:OVCAR-8,0.43,OVOVCAR8,Ovarian
+63878,Cytarabine,FDA approved,Ds,138,123,OV:OVCAR-8,0.66,OVOVCAR8,Ovarian
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,OV:OVCAR-8,0.22,OVOVCAR8,Ovarian
+613327,Gemcitabine,FDA approved,Ds,10,9,OV:SK-OV-3,-0.59,OVSKOV3,Ovarian
+740,Methotrexate,FDA approved,Df|DHFR,143,76,OV:SK-OV-3,-1.44,OVSKOV3,Ovarian
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,OV:SK-OV-3,-1.19,OVSKOV3,Ovarian
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,OV:SK-OV-3,0.89,OVSKOV3,Ovarian
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,OV:SK-OV-3,0.61,OVSKOV3,Ovarian
+63878,Cytarabine,FDA approved,Ds,138,123,OV:SK-OV-3,-0.87,OVSKOV3,Ovarian
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,OV:SK-OV-3,-0.9,OVSKOV3,Ovarian
+613327,Gemcitabine,FDA approved,Ds,10,9,OV:NCI/ADR-RES,0.82,OVNCIADRRES,Ovarian
+740,Methotrexate,FDA approved,Df|DHFR,143,76,OV:NCI/ADR-RES,0.38,OVNCIADRRES,Ovarian
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,OV:NCI/ADR-RES,0.35,OVNCIADRRES,Ovarian
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,OV:NCI/ADR-RES,0.28,OVNCIADRRES,Ovarian
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,OV:NCI/ADR-RES,0.52,OVNCIADRRES,Ovarian
+63878,Cytarabine,FDA approved,Ds,138,123,OV:NCI/ADR-RES,0.54,OVNCIADRRES,Ovarian
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,OV:NCI/ADR-RES,-0.06,OVNCIADRRES,Ovarian
+613327,Gemcitabine,FDA approved,Ds,10,9,PR:PC-3,-1.15,PRPC3,Prostate
+740,Methotrexate,FDA approved,Df|DHFR,143,76,PR:PC-3,0.63,PRPC3,Prostate
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,PR:PC-3,0.52,PRPC3,Prostate
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,PR:PC-3,0.12,PRPC3,Prostate
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,PR:PC-3,-0.32,PRPC3,Prostate
+63878,Cytarabine,FDA approved,Ds,138,123,PR:PC-3,-0.34,PRPC3,Prostate
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,PR:PC-3,-0.35,PRPC3,Prostate
+613327,Gemcitabine,FDA approved,Ds,10,9,PR:DU-145,0.29,PRDU145,Prostate
+740,Methotrexate,FDA approved,Df|DHFR,143,76,PR:DU-145,0.51,PRDU145,Prostate
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,PR:DU-145,0.54,PRDU145,Prostate
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,PR:DU-145,0.54,PRDU145,Prostate
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,PR:DU-145,0.51,PRDU145,Prostate
+63878,Cytarabine,FDA approved,Ds,138,123,PR:DU-145,0.44,PRDU145,Prostate
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,PR:DU-145,0.59,PRDU145,Prostate
+613327,Gemcitabine,FDA approved,Ds,10,9,RE:786-0,1.2,RE7860,Renal
+740,Methotrexate,FDA approved,Df|DHFR,143,76,RE:786-0,0.68,RE7860,Renal
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,RE:786-0,0.65,RE7860,Renal
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,RE:786-0,0.62,RE7860,Renal
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,RE:786-0,0.38,RE7860,Renal
+63878,Cytarabine,FDA approved,Ds,138,123,RE:786-0,0.84,RE7860,Renal
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,RE:786-0,0.39,RE7860,Renal
+613327,Gemcitabine,FDA approved,Ds,10,9,RE:A498,0.24,REA498,Renal
+740,Methotrexate,FDA approved,Df|DHFR,143,76,RE:A498,-0.89,REA498,Renal
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,RE:A498,0.26,REA498,Renal
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,RE:A498,-1.37,REA498,Renal
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,RE:A498,-1.31,REA498,Renal
+63878,Cytarabine,FDA approved,Ds,138,123,RE:A498,-0.19,REA498,Renal
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,RE:A498,0.53,REA498,Renal
+613327,Gemcitabine,FDA approved,Ds,10,9,RE:ACHN,1.61,REACHN,Renal
+740,Methotrexate,FDA approved,Df|DHFR,143,76,RE:ACHN,0.5,REACHN,Renal
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,RE:ACHN,0.65,REACHN,Renal
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,RE:ACHN,-0.17,REACHN,Renal
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,RE:ACHN,-0.32,REACHN,Renal
+63878,Cytarabine,FDA approved,Ds,138,123,RE:ACHN,1.04,REACHN,Renal
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,RE:ACHN,0.4,REACHN,Renal
+613327,Gemcitabine,FDA approved,Ds,10,9,RE:CAKI-1,0.71,RECAKI1,Renal
+740,Methotrexate,FDA approved,Df|DHFR,143,76,RE:CAKI-1,0.54,RECAKI1,Renal
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,RE:CAKI-1,0.45,RECAKI1,Renal
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,RE:CAKI-1,0.31,RECAKI1,Renal
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,RE:CAKI-1,0.56,RECAKI1,Renal
+63878,Cytarabine,FDA approved,Ds,138,123,RE:CAKI-1,0.63,RECAKI1,Renal
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,RE:CAKI-1,0.95,RECAKI1,Renal
+613327,Gemcitabine,FDA approved,Ds,10,9,RE:RXF 393,0.47,RERXF393,Renal
+740,Methotrexate,FDA approved,Df|DHFR,143,76,RE:RXF 393,-1.4,RERXF393,Renal
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,RE:RXF 393,-0.22,RERXF393,Renal
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,RE:RXF 393,-1.0,RERXF393,Renal
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,RE:RXF 393,0.34,RERXF393,Renal
+63878,Cytarabine,FDA approved,Ds,138,123,RE:RXF 393,-0.85,RERXF393,Renal
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,RE:RXF 393,-0.43,RERXF393,Renal
+613327,Gemcitabine,FDA approved,Ds,10,9,RE:SN12C,0.16,RESN12C,Renal
+740,Methotrexate,FDA approved,Df|DHFR,143,76,RE:SN12C,0.6,RESN12C,Renal
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,RE:SN12C,0.6,RESN12C,Renal
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,RE:SN12C,-0.88,RESN12C,Renal
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,RE:SN12C,-0.05,RESN12C,Renal
+63878,Cytarabine,FDA approved,Ds,138,123,RE:SN12C,0.38,RESN12C,Renal
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,RE:SN12C,-0.09,RESN12C,Renal
+613327,Gemcitabine,FDA approved,Ds,10,9,RE:TK-10,-1.39,RETK10,Renal
+740,Methotrexate,FDA approved,Df|DHFR,143,76,RE:TK-10,-1.64,RETK10,Renal
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,RE:TK-10,-0.61,RETK10,Renal
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,RE:TK-10,0.49,RETK10,Renal
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,RE:TK-10,0.16,RETK10,Renal
+63878,Cytarabine,FDA approved,Ds,138,123,RE:TK-10,-1.09,RETK10,Renal
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,RE:TK-10,-1.4,RETK10,Renal
+613327,Gemcitabine,FDA approved,Ds,10,9,RE:UO-31,0.89,REUO31,Renal
+740,Methotrexate,FDA approved,Df|DHFR,143,76,RE:UO-31,0.23,REUO31,Renal
+27640,Floxuridine,FDA approved,Ds|TYMS,132,77,RE:UO-31,0.44,REUO31,Renal
+755,6-Mercaptopurine,FDA approved,Ds|PPAT,135,97,RE:UO-31,-0.18,REUO31,Renal
+752,6-Thioguanine,FDA approved,Ds|IMPDH2|IMPDH,138,113,RE:UO-31,-0.16,REUO31,Renal
+63878,Cytarabine,FDA approved,Ds,138,123,RE:UO-31,0.17,REUO31,Renal
+19893,Fluorouracil,FDA approved,Ds|Rs|TYMS,1891,253,RE:UO-31,0.59,REUO31,Renal

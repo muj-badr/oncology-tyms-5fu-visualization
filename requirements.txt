@@ -1,0 +1,12 @@
+pandas>=2.2,<3
+numpy>=2.0,<3
+scipy>=1.13,<2
+plotly>=6.0,<7
+streamlit>=1.45,<2
+openpyxl>=3.1,<4
+xlrd>=2.0,<3
+matplotlib>=3.9,<4
+nbformat>=5.10,<6
+nbclient>=0.10,<1
+ipykernel>=6.29,<8
+pytest>=8.0,<9

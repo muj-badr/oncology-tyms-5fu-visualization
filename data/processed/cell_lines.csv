@@ -1,0 +1,61 @@
+cell_key,cell_line_metadata,tissue,histology,doubling_time_hours
+BRMCF7,BR:MCF7,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4
+BRMDAMB231,BR:MDA-MB-231,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9
+BRHS578T,BR:HS578T,Breast,Carcinosarcoma-mammary gland; breast,53.8
+BRBT549,BR:BT-549,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9
+BRT47D,BR:T47D,Breast,infiltrating ductal carcinoma,45.5
+CNSSF268,CNS:SF-268,Central nervous system,"Glioblastoma, ud",33.1
+CNSSF295,CNS:SF-295,Central nervous system,"Glioblastoma, ud",29.5
+CNSSF539,CNS:SF-539,Central nervous system,Glial cell neoplasm,35.4
+CNSSNB19,CNS:SNB-19,Central nervous system,"Glioblastoma, ud",34.6
+CNSSNB75,CNS:SNB-75,Central nervous system,Astrocytoma,62.8
+CNSU251,CNS:U251,Central nervous system,"Glioblastoma,ud",23.8
+COCOLO205,CO:COLO205,Colon,Adenocarcinoma,23.8
+COHCC2998,CO:HCC-2998,Colon,carcinoma,31.5
+COHCT116,CO:HCT-116,Colon,carcinoma-vpd,17.4
+COHCT15,CO:HCT-15,Colon,Adenocarcinoma p/md,20.6
+COHT29,CO:HT29,Colon,Adenocarcinoma-md,19.5
+COKM12,CO:KM12,Colon,Adenocarcinome-pd,23.7
+COSW620,CO:SW-620,Colon,Carcinoma-ud,20.4
+LECCRFCEM,LE:CCRF-CEM,Leukemia,ALL,26.7
+LEHL60,LE:HL-60,Leukemia,Pro myelocytic leukemia,28.6
+LEK562,LE:K-562,Leukemia,CML,19.6
+LEMOLT4,LE:MOLT-4,Leukemia,ALL (cells were taken when patient was in relapse),27.9
+LERPMI8226,LE:RPMI-8226,Leukemia,Myeloma,33.5
+LESR,LE:SR,Leukemia,Lymphoma,28.7
+MELOXIMVI,ME:LOXIMVI,Melanoma,Malignant amelanotic melanoma,20.5
+MEMALME3M,ME:MALME-3M,Melanoma,Malignant melanotic melanoma,46.2
+MEM14,ME:M14,Melanoma,Melanotic melanoma,26.3
+MESKMEL2,ME:SK-MEL-2,Melanoma,Malignant melanotic melanoma,45.5
+MESKMEL28,ME:SK-MEL-28,Melanoma,Malignant melanotic melanoma,35.1
+MESKMEL5,ME:SK-MEL-5,Melanoma,Malignant melanotic melanoma,25.2
+MEUACC257,ME:UACC-257,Melanoma,Melanotic melanoma,38.5
+MEUACC62,ME:UACC-62,Melanoma,Melanotic melanoma,31.3
+MEMDAMB435,ME:MDA-MB-435,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8
+MEMDAN,ME:MDA-N,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5
+LCA549,LC:A549,Non-small cell lung,Adenocarcinoma-p/md,22.9
+LCEKVX,LC:EKVX,Non-small cell lung,Adenocarcinoma-md,43.6
+LCHOP62,LC:HOP-62,Non-small cell lung,adenocarcinoma-ud,39
+LCHOP92,LC:HOP-92,Non-small cell lung,Large cell-ud,79.5
+LCNCIH226,LC:NCI-H226,Non-small cell lung,Squamous cell carcinoma-vpd,61
+LCNCIH23,LC:NCI-H23,Non-small cell lung,Adenocarcinoma-ud,33.4
+LCNCIH322M,LC:NCI-H322M,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3
+LCNCIH460,LC:NCI-H460,Non-small cell lung,Large Cell Carcinoma-ud,17.8
+LCNCIH522,LC:NCI-H522,Non-small cell lung,Adenocarcinoma-vpd,38.2
+OVIGROV1,OV:IGROV1,Ovarian,Cystoadenocarcinoma-pd,31
+OVOVCAR3,OV:OVCAR-3,Ovarian,Adenocarcinoma-md,34.7
+OVOVCAR4,OV:OVCAR-4,Ovarian,Adenocarcinoma-md,41.4
+OVOVCAR5,OV:OVCAR-5,Ovarian,Adenocarcinoma-wd,48.8
+OVOVCAR8,OV:OVCAR-8,Ovarian,Carcinoma-ud,26.1
+OVSKOV3,OV:SK-OV-3,Ovarian,Adenocarcinoma-vpd,48.7
+OVNCIADRRES,OV:NCI-ADR-RES,Ovarian,Adenocarinoma,34
+PRPC3,PR:PC-3,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1
+PRDU145,PR:DU-145,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3
+RE7860,RE:786-0,Renal,Adenocarcinoma,22.4
+REA498,RE:A498,Renal,Adenocarcinoma,66.8
+REACHN,RE:ACHN,Renal,Renal cell carcinoma-p/md,27.5
+RECAKI1,RE:CAKI-1,Renal,Clear cell carcinoma,39
+RERXF393,RE:RXF-393,Renal,hypernephroma-pd,62.9
+RESN12C,RE:SN12C,Renal,Renal cell carcinoma-pd,29.5
+RETK10,RE:TK-10,Renal,Renal Spindle cell carcinoma,51.3
+REUO31,RE:UO-31,Renal,Renal cell carcinoma-vpd,41.7

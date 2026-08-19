@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-08-19T03:01:20.761632+00:00",
+  "source": "NCI CellMiner",
+  "activity_definition": "Average z-score of negative log10 GI50 across experiments passing CellMiner QC; higher values indicate greater sensitivity.",
+  "expression_release": {
+    "database_version": "2.15",
+    "genome_version": "HG-19",
+    "release_date": "09-11-2025"
+  },
+  "drug_release": {
+    "database_version": "2.15",
+    "genome_version": "HG-19",
+    "release_date": "09-17-2025"
+  },
+  "source_files": {
+    "expression": {
+      "url": "https://discover.nci.nih.gov/cellminer/download/processeddataset/nci60_RNA__5_Platform_Gene_Transcript_Average_z_scores.zip",
+      "sha256": "9ce447892b86e48af2cc353d91abe0f8311ce4496569789d46991b17ec748709",
+      "bytes": 14901994
+    },
+    "drug_activity": {
+      "url": "https://discover.nci.nih.gov/cellminer/download/processeddataset/DTP_NCI60_ZSCORE.zip",
+      "sha256": "17e6a62597a32caa5d43d2e8f81422c108b47bcefd51a3b2269834001da1d7aa",
+      "bytes": 8514360
+    },
+    "cell_metadata": {
+      "url": "https://discover.nci.nih.gov/cellminer/samples/NCI60_CELL_LINE_METADATA.txt",
+      "sha256": "370e12a5ecbe3e617f649c47edbd3d40cee74012b88797e2af7c27f30ffe5528",
+      "bytes": 12977
+    }
+  },
+  "validation": {
+    "metadata_cell_lines": 60,
+    "expression_cell_lines": 60,
+    "activity_cell_lines": 60,
+    "genes": 9,
+    "drugs": 7,
+    "analysis_rows": 3780,
+    "tyms_5fu_complete_rows": 60,
+    "unmatched_expression": [],
+    "unmatched_activity": []
+  }
+}

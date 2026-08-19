@@ -1,0 +1,541 @@
+gene,entrez_id,chromosome,cytoband,cell_line,expression_z,cell_key,gene_role,tissue,histology,doubling_time_hours
+DPYD,1806,1,1p22,BR:MCF7,-1.398,BRMCF7,5-FU catabolism,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4
+UMPS,7372,3,3q13,BR:MCF7,0.004,BRMCF7,Fluoropyrimidine activation,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4
+DCK,1633,4,4q13.3-q21.1,BR:MCF7,-0.154,BRMCF7,Nucleoside analog activation,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4
+DHFR,1719,5,5q11.2-q13.2,BR:MCF7,0.299,BRMCF7,Methotrexate target,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4
+SLC29A1,2030,6,6p21.1,BR:MCF7,0.638,BRMCF7,Nucleoside transport,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4
+RRM1,6240,11,11p15.5,BR:MCF7,0.29,BRMCF7,Deoxynucleotide synthesis,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4
+TK1,7083,17,17q23.2-q25.3,BR:MCF7,0.74,BRMCF7,Pyrimidine salvage,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4
+TYMS,7298,18,18p11.32,BR:MCF7,-1.596,BRMCF7,Primary 5-FU pathway target,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4
+TYMP,1890,22,22q13.33,BR:MCF7,-0.424,BRMCF7,Fluoropyrimidine activation,Breast,Adenocarcinoma- mammary gland; breast; metastatic site: pleural effusion;,25.4
+DPYD,1806,1,1p22,BR:MDA-MB-231,1.814,BRMDAMB231,5-FU catabolism,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9
+UMPS,7372,3,3q13,BR:MDA-MB-231,-1.269,BRMDAMB231,Fluoropyrimidine activation,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9
+DCK,1633,4,4q13.3-q21.1,BR:MDA-MB-231,0.452,BRMDAMB231,Nucleoside analog activation,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9
+DHFR,1719,5,5q11.2-q13.2,BR:MDA-MB-231,0.603,BRMDAMB231,Methotrexate target,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9
+SLC29A1,2030,6,6p21.1,BR:MDA-MB-231,2.304,BRMDAMB231,Nucleoside transport,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9
+RRM1,6240,11,11p15.5,BR:MDA-MB-231,1.361,BRMDAMB231,Deoxynucleotide synthesis,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9
+TK1,7083,17,17q23.2-q25.3,BR:MDA-MB-231,0.162,BRMDAMB231,Pyrimidine salvage,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9
+TYMS,7298,18,18p11.32,BR:MDA-MB-231,1.373,BRMDAMB231,Primary 5-FU pathway target,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9
+TYMP,1890,22,22q13.33,BR:MDA-MB-231,-0.484,BRMDAMB231,Fluoropyrimidine activation,Breast,Adenocarcinoma-mammary gland; breast; epithelial; metastatic site: pleural effusion;,41.9
+DPYD,1806,1,1p22,BR:HS 578T,0.928,BRHS578T,5-FU catabolism,Breast,Carcinosarcoma-mammary gland; breast,53.8
+UMPS,7372,3,3q13,BR:HS 578T,-0.436,BRHS578T,Fluoropyrimidine activation,Breast,Carcinosarcoma-mammary gland; breast,53.8
+DCK,1633,4,4q13.3-q21.1,BR:HS 578T,-0.471,BRHS578T,Nucleoside analog activation,Breast,Carcinosarcoma-mammary gland; breast,53.8
+DHFR,1719,5,5q11.2-q13.2,BR:HS 578T,-1.146,BRHS578T,Methotrexate target,Breast,Carcinosarcoma-mammary gland; breast,53.8
+SLC29A1,2030,6,6p21.1,BR:HS 578T,-0.849,BRHS578T,Nucleoside transport,Breast,Carcinosarcoma-mammary gland; breast,53.8
+RRM1,6240,11,11p15.5,BR:HS 578T,-0.761,BRHS578T,Deoxynucleotide synthesis,Breast,Carcinosarcoma-mammary gland; breast,53.8
+TK1,7083,17,17q23.2-q25.3,BR:HS 578T,-0.471,BRHS578T,Pyrimidine salvage,Breast,Carcinosarcoma-mammary gland; breast,53.8
+TYMS,7298,18,18p11.32,BR:HS 578T,-0.52,BRHS578T,Primary 5-FU pathway target,Breast,Carcinosarcoma-mammary gland; breast,53.8
+TYMP,1890,22,22q13.33,BR:HS 578T,-0.387,BRHS578T,Fluoropyrimidine activation,Breast,Carcinosarcoma-mammary gland; breast,53.8
+DPYD,1806,1,1p22,BR:BT-549,0.214,BRBT549,5-FU catabolism,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9
+UMPS,7372,3,3q13,BR:BT-549,-0.586,BRBT549,Fluoropyrimidine activation,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9
+DCK,1633,4,4q13.3-q21.1,BR:BT-549,-0.289,BRBT549,Nucleoside analog activation,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9
+DHFR,1719,5,5q11.2-q13.2,BR:BT-549,-0.35,BRBT549,Methotrexate target,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9
+SLC29A1,2030,6,6p21.1,BR:BT-549,0.252,BRBT549,Nucleoside transport,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9
+RRM1,6240,11,11p15.5,BR:BT-549,-0.715,BRBT549,Deoxynucleotide synthesis,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9
+TK1,7083,17,17q23.2-q25.3,BR:BT-549,-0.993,BRBT549,Pyrimidine salvage,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9
+TYMS,7298,18,18p11.32,BR:BT-549,-1.182,BRBT549,Primary 5-FU pathway target,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9
+TYMP,1890,22,22q13.33,BR:BT-549,0.829,BRBT549,Fluoropyrimidine activation,Breast,Papillary infiltrating ductal carcinoma-mammary gland; breast,53.9
+DPYD,1806,1,1p22,BR:T-47D,-1.48,BRT47D,5-FU catabolism,Breast,infiltrating ductal carcinoma,45.5
+UMPS,7372,3,3q13,BR:T-47D,0.221,BRT47D,Fluoropyrimidine activation,Breast,infiltrating ductal carcinoma,45.5
+DCK,1633,4,4q13.3-q21.1,BR:T-47D,-0.896,BRT47D,Nucleoside analog activation,Breast,infiltrating ductal carcinoma,45.5
+DHFR,1719,5,5q11.2-q13.2,BR:T-47D,-0.202,BRT47D,Methotrexate target,Breast,infiltrating ductal carcinoma,45.5
+SLC29A1,2030,6,6p21.1,BR:T-47D,-0.177,BRT47D,Nucleoside transport,Breast,infiltrating ductal carcinoma,45.5
+RRM1,6240,11,11p15.5,BR:T-47D,-0.748,BRT47D,Deoxynucleotide synthesis,Breast,infiltrating ductal carcinoma,45.5
+TK1,7083,17,17q23.2-q25.3,BR:T-47D,0.526,BRT47D,Pyrimidine salvage,Breast,infiltrating ductal carcinoma,45.5
+TYMS,7298,18,18p11.32,BR:T-47D,-2.432,BRT47D,Primary 5-FU pathway target,Breast,infiltrating ductal carcinoma,45.5
+TYMP,1890,22,22q13.33,BR:T-47D,-0.266,BRT47D,Fluoropyrimidine activation,Breast,infiltrating ductal carcinoma,45.5
+DPYD,1806,1,1p22,CNS:SF-268,1.438,CNSSF268,5-FU catabolism,Central nervous system,"Glioblastoma, ud",33.1
+UMPS,7372,3,3q13,CNS:SF-268,-0.611,CNSSF268,Fluoropyrimidine activation,Central nervous system,"Glioblastoma, ud",33.1
+DCK,1633,4,4q13.3-q21.1,CNS:SF-268,0.975,CNSSF268,Nucleoside analog activation,Central nervous system,"Glioblastoma, ud",33.1
+DHFR,1719,5,5q11.2-q13.2,CNS:SF-268,0.828,CNSSF268,Methotrexate target,Central nervous system,"Glioblastoma, ud",33.1
+SLC29A1,2030,6,6p21.1,CNS:SF-268,0.043,CNSSF268,Nucleoside transport,Central nervous system,"Glioblastoma, ud",33.1
+RRM1,6240,11,11p15.5,CNS:SF-268,2.743,CNSSF268,Deoxynucleotide synthesis,Central nervous system,"Glioblastoma, ud",33.1
+TK1,7083,17,17q23.2-q25.3,CNS:SF-268,1.077,CNSSF268,Pyrimidine salvage,Central nervous system,"Glioblastoma, ud",33.1
+TYMS,7298,18,18p11.32,CNS:SF-268,0.69,CNSSF268,Primary 5-FU pathway target,Central nervous system,"Glioblastoma, ud",33.1
+TYMP,1890,22,22q13.33,CNS:SF-268,-0.953,CNSSF268,Fluoropyrimidine activation,Central nervous system,"Glioblastoma, ud",33.1
+DPYD,1806,1,1p22,CNS:SF-295,0.86,CNSSF295,5-FU catabolism,Central nervous system,"Glioblastoma, ud",29.5
+UMPS,7372,3,3q13,CNS:SF-295,-0.105,CNSSF295,Fluoropyrimidine activation,Central nervous system,"Glioblastoma, ud",29.5
+DCK,1633,4,4q13.3-q21.1,CNS:SF-295,0.044,CNSSF295,Nucleoside analog activation,Central nervous system,"Glioblastoma, ud",29.5
+DHFR,1719,5,5q11.2-q13.2,CNS:SF-295,0.033,CNSSF295,Methotrexate target,Central nervous system,"Glioblastoma, ud",29.5
+SLC29A1,2030,6,6p21.1,CNS:SF-295,-0.942,CNSSF295,Nucleoside transport,Central nervous system,"Glioblastoma, ud",29.5
+RRM1,6240,11,11p15.5,CNS:SF-295,0.671,CNSSF295,Deoxynucleotide synthesis,Central nervous system,"Glioblastoma, ud",29.5
+TK1,7083,17,17q23.2-q25.3,CNS:SF-295,0.613,CNSSF295,Pyrimidine salvage,Central nervous system,"Glioblastoma, ud",29.5
+TYMS,7298,18,18p11.32,CNS:SF-295,0.414,CNSSF295,Primary 5-FU pathway target,Central nervous system,"Glioblastoma, ud",29.5
+TYMP,1890,22,22q13.33,CNS:SF-295,-0.637,CNSSF295,Fluoropyrimidine activation,Central nervous system,"Glioblastoma, ud",29.5
+DPYD,1806,1,1p22,CNS:SF-539,0.837,CNSSF539,5-FU catabolism,Central nervous system,Glial cell neoplasm,35.4
+UMPS,7372,3,3q13,CNS:SF-539,0.252,CNSSF539,Fluoropyrimidine activation,Central nervous system,Glial cell neoplasm,35.4
+DCK,1633,4,4q13.3-q21.1,CNS:SF-539,-0.544,CNSSF539,Nucleoside analog activation,Central nervous system,Glial cell neoplasm,35.4
+DHFR,1719,5,5q11.2-q13.2,CNS:SF-539,-0.291,CNSSF539,Methotrexate target,Central nervous system,Glial cell neoplasm,35.4
+SLC29A1,2030,6,6p21.1,CNS:SF-539,-0.9,CNSSF539,Nucleoside transport,Central nervous system,Glial cell neoplasm,35.4
+RRM1,6240,11,11p15.5,CNS:SF-539,-0.399,CNSSF539,Deoxynucleotide synthesis,Central nervous system,Glial cell neoplasm,35.4
+TK1,7083,17,17q23.2-q25.3,CNS:SF-539,-1.141,CNSSF539,Pyrimidine salvage,Central nervous system,Glial cell neoplasm,35.4
+TYMS,7298,18,18p11.32,CNS:SF-539,-1.154,CNSSF539,Primary 5-FU pathway target,Central nervous system,Glial cell neoplasm,35.4
+TYMP,1890,22,22q13.33,CNS:SF-539,0.514,CNSSF539,Fluoropyrimidine activation,Central nervous system,Glial cell neoplasm,35.4
+DPYD,1806,1,1p22,CNS:SNB-19,1.227,CNSSNB19,5-FU catabolism,Central nervous system,"Glioblastoma, ud",34.6
+UMPS,7372,3,3q13,CNS:SNB-19,-0.433,CNSSNB19,Fluoropyrimidine activation,Central nervous system,"Glioblastoma, ud",34.6
+DCK,1633,4,4q13.3-q21.1,CNS:SNB-19,1.779,CNSSNB19,Nucleoside analog activation,Central nervous system,"Glioblastoma, ud",34.6
+DHFR,1719,5,5q11.2-q13.2,CNS:SNB-19,1.229,CNSSNB19,Methotrexate target,Central nervous system,"Glioblastoma, ud",34.6
+SLC29A1,2030,6,6p21.1,CNS:SNB-19,-0.687,CNSSNB19,Nucleoside transport,Central nervous system,"Glioblastoma, ud",34.6
+RRM1,6240,11,11p15.5,CNS:SNB-19,0.455,CNSSNB19,Deoxynucleotide synthesis,Central nervous system,"Glioblastoma, ud",34.6
+TK1,7083,17,17q23.2-q25.3,CNS:SNB-19,0.692,CNSSNB19,Pyrimidine salvage,Central nervous system,"Glioblastoma, ud",34.6
+TYMS,7298,18,18p11.32,CNS:SNB-19,1.207,CNSSNB19,Primary 5-FU pathway target,Central nervous system,"Glioblastoma, ud",34.6
+TYMP,1890,22,22q13.33,CNS:SNB-19,-0.655,CNSSNB19,Fluoropyrimidine activation,Central nervous system,"Glioblastoma, ud",34.6
+DPYD,1806,1,1p22,CNS:SNB-75,1.525,CNSSNB75,5-FU catabolism,Central nervous system,Astrocytoma,62.8
+UMPS,7372,3,3q13,CNS:SNB-75,-1.416,CNSSNB75,Fluoropyrimidine activation,Central nervous system,Astrocytoma,62.8
+DCK,1633,4,4q13.3-q21.1,CNS:SNB-75,-0.599,CNSSNB75,Nucleoside analog activation,Central nervous system,Astrocytoma,62.8
+DHFR,1719,5,5q11.2-q13.2,CNS:SNB-75,0.754,CNSSNB75,Methotrexate target,Central nervous system,Astrocytoma,62.8
+SLC29A1,2030,6,6p21.1,CNS:SNB-75,-1.944,CNSSNB75,Nucleoside transport,Central nervous system,Astrocytoma,62.8
+RRM1,6240,11,11p15.5,CNS:SNB-75,0.46,CNSSNB75,Deoxynucleotide synthesis,Central nervous system,Astrocytoma,62.8
+TK1,7083,17,17q23.2-q25.3,CNS:SNB-75,-1.071,CNSSNB75,Pyrimidine salvage,Central nervous system,Astrocytoma,62.8
+TYMS,7298,18,18p11.32,CNS:SNB-75,-0.808,CNSSNB75,Primary 5-FU pathway target,Central nervous system,Astrocytoma,62.8
+TYMP,1890,22,22q13.33,CNS:SNB-75,-0.548,CNSSNB75,Fluoropyrimidine activation,Central nervous system,Astrocytoma,62.8
+DPYD,1806,1,1p22,CNS:U251,0.7,CNSU251,5-FU catabolism,Central nervous system,"Glioblastoma,ud",23.8
+UMPS,7372,3,3q13,CNS:U251,-1.252,CNSU251,Fluoropyrimidine activation,Central nervous system,"Glioblastoma,ud",23.8
+DCK,1633,4,4q13.3-q21.1,CNS:U251,-0.216,CNSU251,Nucleoside analog activation,Central nervous system,"Glioblastoma,ud",23.8
+DHFR,1719,5,5q11.2-q13.2,CNS:U251,0.132,CNSU251,Methotrexate target,Central nervous system,"Glioblastoma,ud",23.8
+SLC29A1,2030,6,6p21.1,CNS:U251,-1.659,CNSU251,Nucleoside transport,Central nervous system,"Glioblastoma,ud",23.8
+RRM1,6240,11,11p15.5,CNS:U251,-0.243,CNSU251,Deoxynucleotide synthesis,Central nervous system,"Glioblastoma,ud",23.8
+TK1,7083,17,17q23.2-q25.3,CNS:U251,0.698,CNSU251,Pyrimidine salvage,Central nervous system,"Glioblastoma,ud",23.8
+TYMS,7298,18,18p11.32,CNS:U251,1.053,CNSU251,Primary 5-FU pathway target,Central nervous system,"Glioblastoma,ud",23.8
+TYMP,1890,22,22q13.33,CNS:U251,-0.611,CNSU251,Fluoropyrimidine activation,Central nervous system,"Glioblastoma,ud",23.8
+DPYD,1806,1,1p22,CO:COLO 205,-1.065,COCOLO205,5-FU catabolism,Colon,Adenocarcinoma,23.8
+UMPS,7372,3,3q13,CO:COLO 205,1.278,COCOLO205,Fluoropyrimidine activation,Colon,Adenocarcinoma,23.8
+DCK,1633,4,4q13.3-q21.1,CO:COLO 205,1.732,COCOLO205,Nucleoside analog activation,Colon,Adenocarcinoma,23.8
+DHFR,1719,5,5q11.2-q13.2,CO:COLO 205,1.967,COCOLO205,Methotrexate target,Colon,Adenocarcinoma,23.8
+SLC29A1,2030,6,6p21.1,CO:COLO 205,0.526,COCOLO205,Nucleoside transport,Colon,Adenocarcinoma,23.8
+RRM1,6240,11,11p15.5,CO:COLO 205,1.185,COCOLO205,Deoxynucleotide synthesis,Colon,Adenocarcinoma,23.8
+TK1,7083,17,17q23.2-q25.3,CO:COLO 205,0.333,COCOLO205,Pyrimidine salvage,Colon,Adenocarcinoma,23.8
+TYMS,7298,18,18p11.32,CO:COLO 205,-1.426,COCOLO205,Primary 5-FU pathway target,Colon,Adenocarcinoma,23.8
+TYMP,1890,22,22q13.33,CO:COLO 205,-0.552,COCOLO205,Fluoropyrimidine activation,Colon,Adenocarcinoma,23.8
+DPYD,1806,1,1p22,CO:HCC-2998,-1.363,COHCC2998,5-FU catabolism,Colon,carcinoma,31.5
+UMPS,7372,3,3q13,CO:HCC-2998,0.552,COHCC2998,Fluoropyrimidine activation,Colon,carcinoma,31.5
+DCK,1633,4,4q13.3-q21.1,CO:HCC-2998,0.427,COHCC2998,Nucleoside analog activation,Colon,carcinoma,31.5
+DHFR,1719,5,5q11.2-q13.2,CO:HCC-2998,0.227,COHCC2998,Methotrexate target,Colon,carcinoma,31.5
+SLC29A1,2030,6,6p21.1,CO:HCC-2998,-0.325,COHCC2998,Nucleoside transport,Colon,carcinoma,31.5
+RRM1,6240,11,11p15.5,CO:HCC-2998,0.145,COHCC2998,Deoxynucleotide synthesis,Colon,carcinoma,31.5
+TK1,7083,17,17q23.2-q25.3,CO:HCC-2998,-0.28,COHCC2998,Pyrimidine salvage,Colon,carcinoma,31.5
+TYMS,7298,18,18p11.32,CO:HCC-2998,-1.546,COHCC2998,Primary 5-FU pathway target,Colon,carcinoma,31.5
+TYMP,1890,22,22q13.33,CO:HCC-2998,0.378,COHCC2998,Fluoropyrimidine activation,Colon,carcinoma,31.5
+DPYD,1806,1,1p22,CO:HCT-116,-0.904,COHCT116,5-FU catabolism,Colon,carcinoma-vpd,17.4
+UMPS,7372,3,3q13,CO:HCT-116,0.25,COHCT116,Fluoropyrimidine activation,Colon,carcinoma-vpd,17.4
+DCK,1633,4,4q13.3-q21.1,CO:HCT-116,0.668,COHCT116,Nucleoside analog activation,Colon,carcinoma-vpd,17.4
+DHFR,1719,5,5q11.2-q13.2,CO:HCT-116,0.225,COHCT116,Methotrexate target,Colon,carcinoma-vpd,17.4
+SLC29A1,2030,6,6p21.1,CO:HCT-116,0.539,COHCT116,Nucleoside transport,Colon,carcinoma-vpd,17.4
+RRM1,6240,11,11p15.5,CO:HCT-116,0.311,COHCT116,Deoxynucleotide synthesis,Colon,carcinoma-vpd,17.4
+TK1,7083,17,17q23.2-q25.3,CO:HCT-116,1.657,COHCT116,Pyrimidine salvage,Colon,carcinoma-vpd,17.4
+TYMS,7298,18,18p11.32,CO:HCT-116,0.59,COHCT116,Primary 5-FU pathway target,Colon,carcinoma-vpd,17.4
+TYMP,1890,22,22q13.33,CO:HCT-116,0.891,COHCT116,Fluoropyrimidine activation,Colon,carcinoma-vpd,17.4
+DPYD,1806,1,1p22,CO:HCT-15,-1.115,COHCT15,5-FU catabolism,Colon,Adenocarcinoma p/md,20.6
+UMPS,7372,3,3q13,CO:HCT-15,0.089,COHCT15,Fluoropyrimidine activation,Colon,Adenocarcinoma p/md,20.6
+DCK,1633,4,4q13.3-q21.1,CO:HCT-15,0.76,COHCT15,Nucleoside analog activation,Colon,Adenocarcinoma p/md,20.6
+DHFR,1719,5,5q11.2-q13.2,CO:HCT-15,0.93,COHCT15,Methotrexate target,Colon,Adenocarcinoma p/md,20.6
+SLC29A1,2030,6,6p21.1,CO:HCT-15,0.733,COHCT15,Nucleoside transport,Colon,Adenocarcinoma p/md,20.6
+RRM1,6240,11,11p15.5,CO:HCT-15,1.328,COHCT15,Deoxynucleotide synthesis,Colon,Adenocarcinoma p/md,20.6
+TK1,7083,17,17q23.2-q25.3,CO:HCT-15,-0.025,COHCT15,Pyrimidine salvage,Colon,Adenocarcinoma p/md,20.6
+TYMS,7298,18,18p11.32,CO:HCT-15,0.576,COHCT15,Primary 5-FU pathway target,Colon,Adenocarcinoma p/md,20.6
+TYMP,1890,22,22q13.33,CO:HCT-15,-0.859,COHCT15,Fluoropyrimidine activation,Colon,Adenocarcinoma p/md,20.6
+DPYD,1806,1,1p22,CO:HT29,-0.604,COHT29,5-FU catabolism,Colon,Adenocarcinoma-md,19.5
+UMPS,7372,3,3q13,CO:HT29,0.826,COHT29,Fluoropyrimidine activation,Colon,Adenocarcinoma-md,19.5
+DCK,1633,4,4q13.3-q21.1,CO:HT29,-0.167,COHT29,Nucleoside analog activation,Colon,Adenocarcinoma-md,19.5
+DHFR,1719,5,5q11.2-q13.2,CO:HT29,-0.276,COHT29,Methotrexate target,Colon,Adenocarcinoma-md,19.5
+SLC29A1,2030,6,6p21.1,CO:HT29,-0.572,COHT29,Nucleoside transport,Colon,Adenocarcinoma-md,19.5
+RRM1,6240,11,11p15.5,CO:HT29,1.114,COHT29,Deoxynucleotide synthesis,Colon,Adenocarcinoma-md,19.5
+TK1,7083,17,17q23.2-q25.3,CO:HT29,0.942,COHT29,Pyrimidine salvage,Colon,Adenocarcinoma-md,19.5
+TYMS,7298,18,18p11.32,CO:HT29,-0.38,COHT29,Primary 5-FU pathway target,Colon,Adenocarcinoma-md,19.5
+TYMP,1890,22,22q13.33,CO:HT29,1.945,COHT29,Fluoropyrimidine activation,Colon,Adenocarcinoma-md,19.5
+DPYD,1806,1,1p22,CO:KM12,-0.817,COKM12,5-FU catabolism,Colon,Adenocarcinome-pd,23.7
+UMPS,7372,3,3q13,CO:KM12,-0.683,COKM12,Fluoropyrimidine activation,Colon,Adenocarcinome-pd,23.7
+DCK,1633,4,4q13.3-q21.1,CO:KM12,1.088,COKM12,Nucleoside analog activation,Colon,Adenocarcinome-pd,23.7
+DHFR,1719,5,5q11.2-q13.2,CO:KM12,0.534,COKM12,Methotrexate target,Colon,Adenocarcinome-pd,23.7
+SLC29A1,2030,6,6p21.1,CO:KM12,-0.235,COKM12,Nucleoside transport,Colon,Adenocarcinome-pd,23.7
+RRM1,6240,11,11p15.5,CO:KM12,0.553,COKM12,Deoxynucleotide synthesis,Colon,Adenocarcinome-pd,23.7
+TK1,7083,17,17q23.2-q25.3,CO:KM12,0.231,COKM12,Pyrimidine salvage,Colon,Adenocarcinome-pd,23.7
+TYMS,7298,18,18p11.32,CO:KM12,-2.169,COKM12,Primary 5-FU pathway target,Colon,Adenocarcinome-pd,23.7
+TYMP,1890,22,22q13.33,CO:KM12,-0.547,COKM12,Fluoropyrimidine activation,Colon,Adenocarcinome-pd,23.7
+DPYD,1806,1,1p22,CO:SW-620,-1.311,COSW620,5-FU catabolism,Colon,Carcinoma-ud,20.4
+UMPS,7372,3,3q13,CO:SW-620,-0.301,COSW620,Fluoropyrimidine activation,Colon,Carcinoma-ud,20.4
+DCK,1633,4,4q13.3-q21.1,CO:SW-620,-0.16,COSW620,Nucleoside analog activation,Colon,Carcinoma-ud,20.4
+DHFR,1719,5,5q11.2-q13.2,CO:SW-620,0.076,COSW620,Methotrexate target,Colon,Carcinoma-ud,20.4
+SLC29A1,2030,6,6p21.1,CO:SW-620,-0.483,COSW620,Nucleoside transport,Colon,Carcinoma-ud,20.4
+RRM1,6240,11,11p15.5,CO:SW-620,1.009,COSW620,Deoxynucleotide synthesis,Colon,Carcinoma-ud,20.4
+TK1,7083,17,17q23.2-q25.3,CO:SW-620,0.154,COSW620,Pyrimidine salvage,Colon,Carcinoma-ud,20.4
+TYMS,7298,18,18p11.32,CO:SW-620,-0.924,COSW620,Primary 5-FU pathway target,Colon,Carcinoma-ud,20.4
+TYMP,1890,22,22q13.33,CO:SW-620,-0.693,COSW620,Fluoropyrimidine activation,Colon,Carcinoma-ud,20.4
+DPYD,1806,1,1p22,LE:CCRF-CEM,0.834,LECCRFCEM,5-FU catabolism,Leukemia,ALL,26.7
+UMPS,7372,3,3q13,LE:CCRF-CEM,-0.25,LECCRFCEM,Fluoropyrimidine activation,Leukemia,ALL,26.7
+DCK,1633,4,4q13.3-q21.1,LE:CCRF-CEM,2.794,LECCRFCEM,Nucleoside analog activation,Leukemia,ALL,26.7
+DHFR,1719,5,5q11.2-q13.2,LE:CCRF-CEM,1.089,LECCRFCEM,Methotrexate target,Leukemia,ALL,26.7
+SLC29A1,2030,6,6p21.1,LE:CCRF-CEM,-0.092,LECCRFCEM,Nucleoside transport,Leukemia,ALL,26.7
+RRM1,6240,11,11p15.5,LE:CCRF-CEM,1.394,LECCRFCEM,Deoxynucleotide synthesis,Leukemia,ALL,26.7
+TK1,7083,17,17q23.2-q25.3,LE:CCRF-CEM,-1.515,LECCRFCEM,Pyrimidine salvage,Leukemia,ALL,26.7
+TYMS,7298,18,18p11.32,LE:CCRF-CEM,1.393,LECCRFCEM,Primary 5-FU pathway target,Leukemia,ALL,26.7
+TYMP,1890,22,22q13.33,LE:CCRF-CEM,-0.592,LECCRFCEM,Fluoropyrimidine activation,Leukemia,ALL,26.7
+DPYD,1806,1,1p22,LE:HL-60(TB),-0.537,LEHL60,5-FU catabolism,Leukemia,Pro myelocytic leukemia,28.6
+UMPS,7372,3,3q13,LE:HL-60(TB),0.747,LEHL60,Fluoropyrimidine activation,Leukemia,Pro myelocytic leukemia,28.6
+DCK,1633,4,4q13.3-q21.1,LE:HL-60(TB),1.281,LEHL60,Nucleoside analog activation,Leukemia,Pro myelocytic leukemia,28.6
+DHFR,1719,5,5q11.2-q13.2,LE:HL-60(TB),0.402,LEHL60,Methotrexate target,Leukemia,Pro myelocytic leukemia,28.6
+SLC29A1,2030,6,6p21.1,LE:HL-60(TB),2.228,LEHL60,Nucleoside transport,Leukemia,Pro myelocytic leukemia,28.6
+RRM1,6240,11,11p15.5,LE:HL-60(TB),0.265,LEHL60,Deoxynucleotide synthesis,Leukemia,Pro myelocytic leukemia,28.6
+TK1,7083,17,17q23.2-q25.3,LE:HL-60(TB),-1.585,LEHL60,Pyrimidine salvage,Leukemia,Pro myelocytic leukemia,28.6
+TYMS,7298,18,18p11.32,LE:HL-60(TB),1.242,LEHL60,Primary 5-FU pathway target,Leukemia,Pro myelocytic leukemia,28.6
+TYMP,1890,22,22q13.33,LE:HL-60(TB),-0.194,LEHL60,Fluoropyrimidine activation,Leukemia,Pro myelocytic leukemia,28.6
+DPYD,1806,1,1p22,LE:K-562,-1.308,LEK562,5-FU catabolism,Leukemia,CML,19.6
+UMPS,7372,3,3q13,LE:K-562,-0.132,LEK562,Fluoropyrimidine activation,Leukemia,CML,19.6
+DCK,1633,4,4q13.3-q21.1,LE:K-562,-0.376,LEK562,Nucleoside analog activation,Leukemia,CML,19.6
+DHFR,1719,5,5q11.2-q13.2,LE:K-562,0.665,LEK562,Methotrexate target,Leukemia,CML,19.6
+SLC29A1,2030,6,6p21.1,LE:K-562,0.905,LEK562,Nucleoside transport,Leukemia,CML,19.6
+RRM1,6240,11,11p15.5,LE:K-562,0.584,LEK562,Deoxynucleotide synthesis,Leukemia,CML,19.6
+TK1,7083,17,17q23.2-q25.3,LE:K-562,-0.432,LEK562,Pyrimidine salvage,Leukemia,CML,19.6
+TYMS,7298,18,18p11.32,LE:K-562,0.444,LEK562,Primary 5-FU pathway target,Leukemia,CML,19.6
+TYMP,1890,22,22q13.33,LE:K-562,-0.284,LEK562,Fluoropyrimidine activation,Leukemia,CML,19.6
+DPYD,1806,1,1p22,LE:MOLT-4,0.833,LEMOLT4,5-FU catabolism,Leukemia,ALL (cells were taken when patient was in relapse),27.9
+UMPS,7372,3,3q13,LE:MOLT-4,0.475,LEMOLT4,Fluoropyrimidine activation,Leukemia,ALL (cells were taken when patient was in relapse),27.9
+DCK,1633,4,4q13.3-q21.1,LE:MOLT-4,2.435,LEMOLT4,Nucleoside analog activation,Leukemia,ALL (cells were taken when patient was in relapse),27.9
+DHFR,1719,5,5q11.2-q13.2,LE:MOLT-4,1.064,LEMOLT4,Methotrexate target,Leukemia,ALL (cells were taken when patient was in relapse),27.9
+SLC29A1,2030,6,6p21.1,LE:MOLT-4,0.866,LEMOLT4,Nucleoside transport,Leukemia,ALL (cells were taken when patient was in relapse),27.9
+RRM1,6240,11,11p15.5,LE:MOLT-4,0.904,LEMOLT4,Deoxynucleotide synthesis,Leukemia,ALL (cells were taken when patient was in relapse),27.9
+TK1,7083,17,17q23.2-q25.3,LE:MOLT-4,-2.769,LEMOLT4,Pyrimidine salvage,Leukemia,ALL (cells were taken when patient was in relapse),27.9
+TYMS,7298,18,18p11.32,LE:MOLT-4,0.917,LEMOLT4,Primary 5-FU pathway target,Leukemia,ALL (cells were taken when patient was in relapse),27.9
+TYMP,1890,22,22q13.33,LE:MOLT-4,-0.398,LEMOLT4,Fluoropyrimidine activation,Leukemia,ALL (cells were taken when patient was in relapse),27.9
+DPYD,1806,1,1p22,LE:RPMI-8226,0.378,LERPMI8226,5-FU catabolism,Leukemia,Myeloma,33.5
+UMPS,7372,3,3q13,LE:RPMI-8226,-0.074,LERPMI8226,Fluoropyrimidine activation,Leukemia,Myeloma,33.5
+DCK,1633,4,4q13.3-q21.1,LE:RPMI-8226,-0.831,LERPMI8226,Nucleoside analog activation,Leukemia,Myeloma,33.5
+DHFR,1719,5,5q11.2-q13.2,LE:RPMI-8226,1.863,LERPMI8226,Methotrexate target,Leukemia,Myeloma,33.5
+SLC29A1,2030,6,6p21.1,LE:RPMI-8226,1.553,LERPMI8226,Nucleoside transport,Leukemia,Myeloma,33.5
+RRM1,6240,11,11p15.5,LE:RPMI-8226,-1.341,LERPMI8226,Deoxynucleotide synthesis,Leukemia,Myeloma,33.5
+TK1,7083,17,17q23.2-q25.3,LE:RPMI-8226,-0.02,LERPMI8226,Pyrimidine salvage,Leukemia,Myeloma,33.5
+TYMS,7298,18,18p11.32,LE:RPMI-8226,0.056,LERPMI8226,Primary 5-FU pathway target,Leukemia,Myeloma,33.5
+TYMP,1890,22,22q13.33,LE:RPMI-8226,3.134,LERPMI8226,Fluoropyrimidine activation,Leukemia,Myeloma,33.5
+DPYD,1806,1,1p22,LE:SR,1.064,LESR,5-FU catabolism,Leukemia,Lymphoma,28.7
+UMPS,7372,3,3q13,LE:SR,1.465,LESR,Fluoropyrimidine activation,Leukemia,Lymphoma,28.7
+DCK,1633,4,4q13.3-q21.1,LE:SR,0.475,LESR,Nucleoside analog activation,Leukemia,Lymphoma,28.7
+DHFR,1719,5,5q11.2-q13.2,LE:SR,-1.003,LESR,Methotrexate target,Leukemia,Lymphoma,28.7
+SLC29A1,2030,6,6p21.1,LE:SR,1.565,LESR,Nucleoside transport,Leukemia,Lymphoma,28.7
+RRM1,6240,11,11p15.5,LE:SR,1.346,LESR,Deoxynucleotide synthesis,Leukemia,Lymphoma,28.7
+TK1,7083,17,17q23.2-q25.3,LE:SR,-0.367,LESR,Pyrimidine salvage,Leukemia,Lymphoma,28.7
+TYMS,7298,18,18p11.32,LE:SR,1.049,LESR,Primary 5-FU pathway target,Leukemia,Lymphoma,28.7
+TYMP,1890,22,22q13.33,LE:SR,1.174,LESR,Fluoropyrimidine activation,Leukemia,Lymphoma,28.7
+DPYD,1806,1,1p22,ME:LOX IMVI,0.942,MELOXIMVI,5-FU catabolism,Melanoma,Malignant amelanotic melanoma,20.5
+UMPS,7372,3,3q13,ME:LOX IMVI,0.598,MELOXIMVI,Fluoropyrimidine activation,Melanoma,Malignant amelanotic melanoma,20.5
+DCK,1633,4,4q13.3-q21.1,ME:LOX IMVI,-0.308,MELOXIMVI,Nucleoside analog activation,Melanoma,Malignant amelanotic melanoma,20.5
+DHFR,1719,5,5q11.2-q13.2,ME:LOX IMVI,0.293,MELOXIMVI,Methotrexate target,Melanoma,Malignant amelanotic melanoma,20.5
+SLC29A1,2030,6,6p21.1,ME:LOX IMVI,1.237,MELOXIMVI,Nucleoside transport,Melanoma,Malignant amelanotic melanoma,20.5
+RRM1,6240,11,11p15.5,ME:LOX IMVI,1.064,MELOXIMVI,Deoxynucleotide synthesis,Melanoma,Malignant amelanotic melanoma,20.5
+TK1,7083,17,17q23.2-q25.3,ME:LOX IMVI,0.138,MELOXIMVI,Pyrimidine salvage,Melanoma,Malignant amelanotic melanoma,20.5
+TYMS,7298,18,18p11.32,ME:LOX IMVI,0.418,MELOXIMVI,Primary 5-FU pathway target,Melanoma,Malignant amelanotic melanoma,20.5
+TYMP,1890,22,22q13.33,ME:LOX IMVI,0.329,MELOXIMVI,Fluoropyrimidine activation,Melanoma,Malignant amelanotic melanoma,20.5
+DPYD,1806,1,1p22,ME:MALME-3M,-1.452,MEMALME3M,5-FU catabolism,Melanoma,Malignant melanotic melanoma,46.2
+UMPS,7372,3,3q13,ME:MALME-3M,0.278,MEMALME3M,Fluoropyrimidine activation,Melanoma,Malignant melanotic melanoma,46.2
+DCK,1633,4,4q13.3-q21.1,ME:MALME-3M,0.062,MEMALME3M,Nucleoside analog activation,Melanoma,Malignant melanotic melanoma,46.2
+DHFR,1719,5,5q11.2-q13.2,ME:MALME-3M,-1.438,MEMALME3M,Methotrexate target,Melanoma,Malignant melanotic melanoma,46.2
+SLC29A1,2030,6,6p21.1,ME:MALME-3M,0.633,MEMALME3M,Nucleoside transport,Melanoma,Malignant melanotic melanoma,46.2
+RRM1,6240,11,11p15.5,ME:MALME-3M,-1.893,MEMALME3M,Deoxynucleotide synthesis,Melanoma,Malignant melanotic melanoma,46.2
+TK1,7083,17,17q23.2-q25.3,ME:MALME-3M,-1.437,MEMALME3M,Pyrimidine salvage,Melanoma,Malignant melanotic melanoma,46.2
+TYMS,7298,18,18p11.32,ME:MALME-3M,-0.175,MEMALME3M,Primary 5-FU pathway target,Melanoma,Malignant melanotic melanoma,46.2
+TYMP,1890,22,22q13.33,ME:MALME-3M,-0.225,MEMALME3M,Fluoropyrimidine activation,Melanoma,Malignant melanotic melanoma,46.2
+DPYD,1806,1,1p22,ME:M14,0.381,MEM14,5-FU catabolism,Melanoma,Melanotic melanoma,26.3
+UMPS,7372,3,3q13,ME:M14,-0.639,MEM14,Fluoropyrimidine activation,Melanoma,Melanotic melanoma,26.3
+DCK,1633,4,4q13.3-q21.1,ME:M14,0.114,MEM14,Nucleoside analog activation,Melanoma,Melanotic melanoma,26.3
+DHFR,1719,5,5q11.2-q13.2,ME:M14,0.117,MEM14,Methotrexate target,Melanoma,Melanotic melanoma,26.3
+SLC29A1,2030,6,6p21.1,ME:M14,-0.121,MEM14,Nucleoside transport,Melanoma,Melanotic melanoma,26.3
+RRM1,6240,11,11p15.5,ME:M14,-0.587,MEM14,Deoxynucleotide synthesis,Melanoma,Melanotic melanoma,26.3
+TK1,7083,17,17q23.2-q25.3,ME:M14,-0.302,MEM14,Pyrimidine salvage,Melanoma,Melanotic melanoma,26.3
+TYMS,7298,18,18p11.32,ME:M14,0.583,MEM14,Primary 5-FU pathway target,Melanoma,Melanotic melanoma,26.3
+TYMP,1890,22,22q13.33,ME:M14,0.264,MEM14,Fluoropyrimidine activation,Melanoma,Melanotic melanoma,26.3
+DPYD,1806,1,1p22,ME:SK-MEL-2,0.106,MESKMEL2,5-FU catabolism,Melanoma,Malignant melanotic melanoma,45.5
+UMPS,7372,3,3q13,ME:SK-MEL-2,0.7,MESKMEL2,Fluoropyrimidine activation,Melanoma,Malignant melanotic melanoma,45.5
+DCK,1633,4,4q13.3-q21.1,ME:SK-MEL-2,0.135,MESKMEL2,Nucleoside analog activation,Melanoma,Malignant melanotic melanoma,45.5
+DHFR,1719,5,5q11.2-q13.2,ME:SK-MEL-2,-0.361,MESKMEL2,Methotrexate target,Melanoma,Malignant melanotic melanoma,45.5
+SLC29A1,2030,6,6p21.1,ME:SK-MEL-2,0.581,MESKMEL2,Nucleoside transport,Melanoma,Malignant melanotic melanoma,45.5
+RRM1,6240,11,11p15.5,ME:SK-MEL-2,-0.521,MESKMEL2,Deoxynucleotide synthesis,Melanoma,Malignant melanotic melanoma,45.5
+TK1,7083,17,17q23.2-q25.3,ME:SK-MEL-2,-0.379,MESKMEL2,Pyrimidine salvage,Melanoma,Malignant melanotic melanoma,45.5
+TYMS,7298,18,18p11.32,ME:SK-MEL-2,0.543,MESKMEL2,Primary 5-FU pathway target,Melanoma,Malignant melanotic melanoma,45.5
+TYMP,1890,22,22q13.33,ME:SK-MEL-2,-0.333,MESKMEL2,Fluoropyrimidine activation,Melanoma,Malignant melanotic melanoma,45.5
+DPYD,1806,1,1p22,ME:SK-MEL-28,-1.307,MESKMEL28,5-FU catabolism,Melanoma,Malignant melanotic melanoma,35.1
+UMPS,7372,3,3q13,ME:SK-MEL-28,0.449,MESKMEL28,Fluoropyrimidine activation,Melanoma,Malignant melanotic melanoma,35.1
+DCK,1633,4,4q13.3-q21.1,ME:SK-MEL-28,0.182,MESKMEL28,Nucleoside analog activation,Melanoma,Malignant melanotic melanoma,35.1
+DHFR,1719,5,5q11.2-q13.2,ME:SK-MEL-28,0.146,MESKMEL28,Methotrexate target,Melanoma,Malignant melanotic melanoma,35.1
+SLC29A1,2030,6,6p21.1,ME:SK-MEL-28,-0.606,MESKMEL28,Nucleoside transport,Melanoma,Malignant melanotic melanoma,35.1
+RRM1,6240,11,11p15.5,ME:SK-MEL-28,0.278,MESKMEL28,Deoxynucleotide synthesis,Melanoma,Malignant melanotic melanoma,35.1
+TK1,7083,17,17q23.2-q25.3,ME:SK-MEL-28,-1.461,MESKMEL28,Pyrimidine salvage,Melanoma,Malignant melanotic melanoma,35.1
+TYMS,7298,18,18p11.32,ME:SK-MEL-28,-0.518,MESKMEL28,Primary 5-FU pathway target,Melanoma,Malignant melanotic melanoma,35.1
+TYMP,1890,22,22q13.33,ME:SK-MEL-28,-0.18,MESKMEL28,Fluoropyrimidine activation,Melanoma,Malignant melanotic melanoma,35.1
+DPYD,1806,1,1p22,ME:SK-MEL-5,-0.891,MESKMEL5,5-FU catabolism,Melanoma,Malignant melanotic melanoma,25.2
+UMPS,7372,3,3q13,ME:SK-MEL-5,0.091,MESKMEL5,Fluoropyrimidine activation,Melanoma,Malignant melanotic melanoma,25.2
+DCK,1633,4,4q13.3-q21.1,ME:SK-MEL-5,0.174,MESKMEL5,Nucleoside analog activation,Melanoma,Malignant melanotic melanoma,25.2
+DHFR,1719,5,5q11.2-q13.2,ME:SK-MEL-5,-0.127,MESKMEL5,Methotrexate target,Melanoma,Malignant melanotic melanoma,25.2
+SLC29A1,2030,6,6p21.1,ME:SK-MEL-5,-0.274,MESKMEL5,Nucleoside transport,Melanoma,Malignant melanotic melanoma,25.2
+RRM1,6240,11,11p15.5,ME:SK-MEL-5,-0.427,MESKMEL5,Deoxynucleotide synthesis,Melanoma,Malignant melanotic melanoma,25.2
+TK1,7083,17,17q23.2-q25.3,ME:SK-MEL-5,0.751,MESKMEL5,Pyrimidine salvage,Melanoma,Malignant melanotic melanoma,25.2
+TYMS,7298,18,18p11.32,ME:SK-MEL-5,0.238,MESKMEL5,Primary 5-FU pathway target,Melanoma,Malignant melanotic melanoma,25.2
+TYMP,1890,22,22q13.33,ME:SK-MEL-5,-0.282,MESKMEL5,Fluoropyrimidine activation,Melanoma,Malignant melanotic melanoma,25.2
+DPYD,1806,1,1p22,ME:UACC-257,-1.376,MEUACC257,5-FU catabolism,Melanoma,Melanotic melanoma,38.5
+UMPS,7372,3,3q13,ME:UACC-257,0.306,MEUACC257,Fluoropyrimidine activation,Melanoma,Melanotic melanoma,38.5
+DCK,1633,4,4q13.3-q21.1,ME:UACC-257,-0.126,MEUACC257,Nucleoside analog activation,Melanoma,Melanotic melanoma,38.5
+DHFR,1719,5,5q11.2-q13.2,ME:UACC-257,0.121,MEUACC257,Methotrexate target,Melanoma,Melanotic melanoma,38.5
+SLC29A1,2030,6,6p21.1,ME:UACC-257,0.022,MEUACC257,Nucleoside transport,Melanoma,Melanotic melanoma,38.5
+RRM1,6240,11,11p15.5,ME:UACC-257,-0.004,MEUACC257,Deoxynucleotide synthesis,Melanoma,Melanotic melanoma,38.5
+TK1,7083,17,17q23.2-q25.3,ME:UACC-257,-0.96,MEUACC257,Pyrimidine salvage,Melanoma,Melanotic melanoma,38.5
+TYMS,7298,18,18p11.32,ME:UACC-257,0.351,MEUACC257,Primary 5-FU pathway target,Melanoma,Melanotic melanoma,38.5
+TYMP,1890,22,22q13.33,ME:UACC-257,-0.487,MEUACC257,Fluoropyrimidine activation,Melanoma,Melanotic melanoma,38.5
+DPYD,1806,1,1p22,ME:UACC-62,0.06,MEUACC62,5-FU catabolism,Melanoma,Melanotic melanoma,31.3
+UMPS,7372,3,3q13,ME:UACC-62,0.899,MEUACC62,Fluoropyrimidine activation,Melanoma,Melanotic melanoma,31.3
+DCK,1633,4,4q13.3-q21.1,ME:UACC-62,-1.236,MEUACC62,Nucleoside analog activation,Melanoma,Melanotic melanoma,31.3
+DHFR,1719,5,5q11.2-q13.2,ME:UACC-62,-1.335,MEUACC62,Methotrexate target,Melanoma,Melanotic melanoma,31.3
+SLC29A1,2030,6,6p21.1,ME:UACC-62,-0.371,MEUACC62,Nucleoside transport,Melanoma,Melanotic melanoma,31.3
+RRM1,6240,11,11p15.5,ME:UACC-62,-0.877,MEUACC62,Deoxynucleotide synthesis,Melanoma,Melanotic melanoma,31.3
+TK1,7083,17,17q23.2-q25.3,ME:UACC-62,-0.567,MEUACC62,Pyrimidine salvage,Melanoma,Melanotic melanoma,31.3
+TYMS,7298,18,18p11.32,ME:UACC-62,-0.067,MEUACC62,Primary 5-FU pathway target,Melanoma,Melanotic melanoma,31.3
+TYMP,1890,22,22q13.33,ME:UACC-62,-0.483,MEUACC62,Fluoropyrimidine activation,Melanoma,Melanotic melanoma,31.3
+DPYD,1806,1,1p22,ME:MDA-MB-435,0.64,MEMDAMB435,5-FU catabolism,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8
+UMPS,7372,3,3q13,ME:MDA-MB-435,1.585,MEMDAMB435,Fluoropyrimidine activation,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8
+DCK,1633,4,4q13.3-q21.1,ME:MDA-MB-435,0.391,MEMDAMB435,Nucleoside analog activation,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8
+DHFR,1719,5,5q11.2-q13.2,ME:MDA-MB-435,0.315,MEMDAMB435,Methotrexate target,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8
+SLC29A1,2030,6,6p21.1,ME:MDA-MB-435,1.296,MEMDAMB435,Nucleoside transport,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8
+RRM1,6240,11,11p15.5,ME:MDA-MB-435,-0.78,MEMDAMB435,Deoxynucleotide synthesis,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8
+TK1,7083,17,17q23.2-q25.3,ME:MDA-MB-435,0.835,MEMDAMB435,Pyrimidine salvage,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8
+TYMS,7298,18,18p11.32,ME:MDA-MB-435,0.653,MEMDAMB435,Primary 5-FU pathway target,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8
+TYMP,1890,22,22q13.33,ME:MDA-MB-435,-0.475,MEMDAMB435,Fluoropyrimidine activation,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,25.8
+DPYD,1806,1,1p22,ME:MDA-N,0.392,MEMDAN,5-FU catabolism,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5
+UMPS,7372,3,3q13,ME:MDA-N,1.527,MEMDAN,Fluoropyrimidine activation,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5
+DCK,1633,4,4q13.3-q21.1,ME:MDA-N,0.341,MEMDAN,Nucleoside analog activation,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5
+DHFR,1719,5,5q11.2-q13.2,ME:MDA-N,0.221,MEMDAN,Methotrexate target,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5
+SLC29A1,2030,6,6p21.1,ME:MDA-N,0.969,MEMDAN,Nucleoside transport,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5
+RRM1,6240,11,11p15.5,ME:MDA-N,-0.589,MEMDAN,Deoxynucleotide synthesis,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5
+TK1,7083,17,17q23.2-q25.3,ME:MDA-N,0.47,MEMDAN,Pyrimidine salvage,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5
+TYMS,7298,18,18p11.32,ME:MDA-N,1.071,MEMDAN,Primary 5-FU pathway target,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5
+TYMP,1890,22,22q13.33,ME:MDA-N,-0.329,MEMDAN,Fluoropyrimidine activation,Melanoma,Ductal carcinoma- mammary gland; breast; duct; metastatic site: pleural effusion;,22.5
+DPYD,1806,1,1p22,LC:A549/ATCC,-0.735,LCA549,5-FU catabolism,Non-small cell lung,Adenocarcinoma-p/md,22.9
+UMPS,7372,3,3q13,LC:A549/ATCC,0.439,LCA549,Fluoropyrimidine activation,Non-small cell lung,Adenocarcinoma-p/md,22.9
+DCK,1633,4,4q13.3-q21.1,LC:A549/ATCC,-0.728,LCA549,Nucleoside analog activation,Non-small cell lung,Adenocarcinoma-p/md,22.9
+DHFR,1719,5,5q11.2-q13.2,LC:A549/ATCC,0.527,LCA549,Methotrexate target,Non-small cell lung,Adenocarcinoma-p/md,22.9
+SLC29A1,2030,6,6p21.1,LC:A549/ATCC,0.049,LCA549,Nucleoside transport,Non-small cell lung,Adenocarcinoma-p/md,22.9
+RRM1,6240,11,11p15.5,LC:A549/ATCC,-0.147,LCA549,Deoxynucleotide synthesis,Non-small cell lung,Adenocarcinoma-p/md,22.9
+TK1,7083,17,17q23.2-q25.3,LC:A549/ATCC,0.628,LCA549,Pyrimidine salvage,Non-small cell lung,Adenocarcinoma-p/md,22.9
+TYMS,7298,18,18p11.32,LC:A549/ATCC,-0.555,LCA549,Primary 5-FU pathway target,Non-small cell lung,Adenocarcinoma-p/md,22.9
+TYMP,1890,22,22q13.33,LC:A549/ATCC,0.084,LCA549,Fluoropyrimidine activation,Non-small cell lung,Adenocarcinoma-p/md,22.9
+DPYD,1806,1,1p22,LC:EKVX,0.212,LCEKVX,5-FU catabolism,Non-small cell lung,Adenocarcinoma-md,43.6
+UMPS,7372,3,3q13,LC:EKVX,-1.007,LCEKVX,Fluoropyrimidine activation,Non-small cell lung,Adenocarcinoma-md,43.6
+DCK,1633,4,4q13.3-q21.1,LC:EKVX,-0.126,LCEKVX,Nucleoside analog activation,Non-small cell lung,Adenocarcinoma-md,43.6
+DHFR,1719,5,5q11.2-q13.2,LC:EKVX,-1.513,LCEKVX,Methotrexate target,Non-small cell lung,Adenocarcinoma-md,43.6
+SLC29A1,2030,6,6p21.1,LC:EKVX,-1.226,LCEKVX,Nucleoside transport,Non-small cell lung,Adenocarcinoma-md,43.6
+RRM1,6240,11,11p15.5,LC:EKVX,-0.71,LCEKVX,Deoxynucleotide synthesis,Non-small cell lung,Adenocarcinoma-md,43.6
+TK1,7083,17,17q23.2-q25.3,LC:EKVX,-1.368,LCEKVX,Pyrimidine salvage,Non-small cell lung,Adenocarcinoma-md,43.6
+TYMS,7298,18,18p11.32,LC:EKVX,-1.538,LCEKVX,Primary 5-FU pathway target,Non-small cell lung,Adenocarcinoma-md,43.6
+TYMP,1890,22,22q13.33,LC:EKVX,2.624,LCEKVX,Fluoropyrimidine activation,Non-small cell lung,Adenocarcinoma-md,43.6
+DPYD,1806,1,1p22,LC:HOP-62,-0.111,LCHOP62,5-FU catabolism,Non-small cell lung,adenocarcinoma-ud,39
+UMPS,7372,3,3q13,LC:HOP-62,-0.194,LCHOP62,Fluoropyrimidine activation,Non-small cell lung,adenocarcinoma-ud,39
+DCK,1633,4,4q13.3-q21.1,LC:HOP-62,0.1,LCHOP62,Nucleoside analog activation,Non-small cell lung,adenocarcinoma-ud,39
+DHFR,1719,5,5q11.2-q13.2,LC:HOP-62,0.399,LCHOP62,Methotrexate target,Non-small cell lung,adenocarcinoma-ud,39
+SLC29A1,2030,6,6p21.1,LC:HOP-62,0.888,LCHOP62,Nucleoside transport,Non-small cell lung,adenocarcinoma-ud,39
+RRM1,6240,11,11p15.5,LC:HOP-62,0.105,LCHOP62,Deoxynucleotide synthesis,Non-small cell lung,adenocarcinoma-ud,39
+TK1,7083,17,17q23.2-q25.3,LC:HOP-62,0.663,LCHOP62,Pyrimidine salvage,Non-small cell lung,adenocarcinoma-ud,39
+TYMS,7298,18,18p11.32,LC:HOP-62,1.181,LCHOP62,Primary 5-FU pathway target,Non-small cell lung,adenocarcinoma-ud,39
+TYMP,1890,22,22q13.33,LC:HOP-62,-0.314,LCHOP62,Fluoropyrimidine activation,Non-small cell lung,adenocarcinoma-ud,39
+DPYD,1806,1,1p22,LC:HOP-92,0.407,LCHOP92,5-FU catabolism,Non-small cell lung,Large cell-ud,79.5
+UMPS,7372,3,3q13,LC:HOP-92,-1.353,LCHOP92,Fluoropyrimidine activation,Non-small cell lung,Large cell-ud,79.5
+DCK,1633,4,4q13.3-q21.1,LC:HOP-92,-1.674,LCHOP92,Nucleoside analog activation,Non-small cell lung,Large cell-ud,79.5
+DHFR,1719,5,5q11.2-q13.2,LC:HOP-92,-1.062,LCHOP92,Methotrexate target,Non-small cell lung,Large cell-ud,79.5
+SLC29A1,2030,6,6p21.1,LC:HOP-92,-0.651,LCHOP92,Nucleoside transport,Non-small cell lung,Large cell-ud,79.5
+RRM1,6240,11,11p15.5,LC:HOP-92,-1.384,LCHOP92,Deoxynucleotide synthesis,Non-small cell lung,Large cell-ud,79.5
+TK1,7083,17,17q23.2-q25.3,LC:HOP-92,-1.524,LCHOP92,Pyrimidine salvage,Non-small cell lung,Large cell-ud,79.5
+TYMS,7298,18,18p11.32,LC:HOP-92,-1.053,LCHOP92,Primary 5-FU pathway target,Non-small cell lung,Large cell-ud,79.5
+TYMP,1890,22,22q13.33,LC:HOP-92,0.266,LCHOP92,Fluoropyrimidine activation,Non-small cell lung,Large cell-ud,79.5
+DPYD,1806,1,1p22,LC:NCI-H226,0.575,LCNCIH226,5-FU catabolism,Non-small cell lung,Squamous cell carcinoma-vpd,61
+UMPS,7372,3,3q13,LC:NCI-H226,-1.871,LCNCIH226,Fluoropyrimidine activation,Non-small cell lung,Squamous cell carcinoma-vpd,61
+DCK,1633,4,4q13.3-q21.1,LC:NCI-H226,-1.655,LCNCIH226,Nucleoside analog activation,Non-small cell lung,Squamous cell carcinoma-vpd,61
+DHFR,1719,5,5q11.2-q13.2,LC:NCI-H226,-0.465,LCNCIH226,Methotrexate target,Non-small cell lung,Squamous cell carcinoma-vpd,61
+SLC29A1,2030,6,6p21.1,LC:NCI-H226,-0.77,LCNCIH226,Nucleoside transport,Non-small cell lung,Squamous cell carcinoma-vpd,61
+RRM1,6240,11,11p15.5,LC:NCI-H226,-0.532,LCNCIH226,Deoxynucleotide synthesis,Non-small cell lung,Squamous cell carcinoma-vpd,61
+TK1,7083,17,17q23.2-q25.3,LC:NCI-H226,-1.135,LCNCIH226,Pyrimidine salvage,Non-small cell lung,Squamous cell carcinoma-vpd,61
+TYMS,7298,18,18p11.32,LC:NCI-H226,-0.143,LCNCIH226,Primary 5-FU pathway target,Non-small cell lung,Squamous cell carcinoma-vpd,61
+TYMP,1890,22,22q13.33,LC:NCI-H226,-0.269,LCNCIH226,Fluoropyrimidine activation,Non-small cell lung,Squamous cell carcinoma-vpd,61
+DPYD,1806,1,1p22,LC:NCI-H23,-1.302,LCNCIH23,5-FU catabolism,Non-small cell lung,Adenocarcinoma-ud,33.4
+UMPS,7372,3,3q13,LC:NCI-H23,0.632,LCNCIH23,Fluoropyrimidine activation,Non-small cell lung,Adenocarcinoma-ud,33.4
+DCK,1633,4,4q13.3-q21.1,LC:NCI-H23,0.062,LCNCIH23,Nucleoside analog activation,Non-small cell lung,Adenocarcinoma-ud,33.4
+DHFR,1719,5,5q11.2-q13.2,LC:NCI-H23,0.243,LCNCIH23,Methotrexate target,Non-small cell lung,Adenocarcinoma-ud,33.4
+SLC29A1,2030,6,6p21.1,LC:NCI-H23,0.431,LCNCIH23,Nucleoside transport,Non-small cell lung,Adenocarcinoma-ud,33.4
+RRM1,6240,11,11p15.5,LC:NCI-H23,-0.187,LCNCIH23,Deoxynucleotide synthesis,Non-small cell lung,Adenocarcinoma-ud,33.4
+TK1,7083,17,17q23.2-q25.3,LC:NCI-H23,-0.626,LCNCIH23,Pyrimidine salvage,Non-small cell lung,Adenocarcinoma-ud,33.4
+TYMS,7298,18,18p11.32,LC:NCI-H23,1.237,LCNCIH23,Primary 5-FU pathway target,Non-small cell lung,Adenocarcinoma-ud,33.4
+TYMP,1890,22,22q13.33,LC:NCI-H23,0.825,LCNCIH23,Fluoropyrimidine activation,Non-small cell lung,Adenocarcinoma-ud,33.4
+DPYD,1806,1,1p22,LC:NCI-H322M,0.441,LCNCIH322M,5-FU catabolism,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3
+UMPS,7372,3,3q13,LC:NCI-H322M,-0.386,LCNCIH322M,Fluoropyrimidine activation,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3
+DCK,1633,4,4q13.3-q21.1,LC:NCI-H322M,0.066,LCNCIH322M,Nucleoside analog activation,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3
+DHFR,1719,5,5q11.2-q13.2,LC:NCI-H322M,-0.821,LCNCIH322M,Methotrexate target,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3
+SLC29A1,2030,6,6p21.1,LC:NCI-H322M,-2.081,LCNCIH322M,Nucleoside transport,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3
+RRM1,6240,11,11p15.5,LC:NCI-H322M,-0.568,LCNCIH322M,Deoxynucleotide synthesis,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3
+TK1,7083,17,17q23.2-q25.3,LC:NCI-H322M,0.581,LCNCIH322M,Pyrimidine salvage,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3
+TYMS,7298,18,18p11.32,LC:NCI-H322M,-1.608,LCNCIH322M,Primary 5-FU pathway target,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3
+TYMP,1890,22,22q13.33,LC:NCI-H322M,-0.397,LCNCIH322M,Fluoropyrimidine activation,Non-small cell lung,Small cell Bronchioalveolar Carcinoma,35.3
+DPYD,1806,1,1p22,LC:NCI-H460,-0.107,LCNCIH460,5-FU catabolism,Non-small cell lung,Large Cell Carcinoma-ud,17.8
+UMPS,7372,3,3q13,LC:NCI-H460,-0.906,LCNCIH460,Fluoropyrimidine activation,Non-small cell lung,Large Cell Carcinoma-ud,17.8
+DCK,1633,4,4q13.3-q21.1,LC:NCI-H460,-0.592,LCNCIH460,Nucleoside analog activation,Non-small cell lung,Large Cell Carcinoma-ud,17.8
+DHFR,1719,5,5q11.2-q13.2,LC:NCI-H460,0.339,LCNCIH460,Methotrexate target,Non-small cell lung,Large Cell Carcinoma-ud,17.8
+SLC29A1,2030,6,6p21.1,LC:NCI-H460,-0.572,LCNCIH460,Nucleoside transport,Non-small cell lung,Large Cell Carcinoma-ud,17.8
+RRM1,6240,11,11p15.5,LC:NCI-H460,0.021,LCNCIH460,Deoxynucleotide synthesis,Non-small cell lung,Large Cell Carcinoma-ud,17.8
+TK1,7083,17,17q23.2-q25.3,LC:NCI-H460,-0.944,LCNCIH460,Pyrimidine salvage,Non-small cell lung,Large Cell Carcinoma-ud,17.8
+TYMS,7298,18,18p11.32,LC:NCI-H460,-0.381,LCNCIH460,Primary 5-FU pathway target,Non-small cell lung,Large Cell Carcinoma-ud,17.8
+TYMP,1890,22,22q13.33,LC:NCI-H460,0.298,LCNCIH460,Fluoropyrimidine activation,Non-small cell lung,Large Cell Carcinoma-ud,17.8
+DPYD,1806,1,1p22,LC:NCI-H522,1.31,LCNCIH522,5-FU catabolism,Non-small cell lung,Adenocarcinoma-vpd,38.2
+UMPS,7372,3,3q13,LC:NCI-H522,-0.707,LCNCIH522,Fluoropyrimidine activation,Non-small cell lung,Adenocarcinoma-vpd,38.2
+DCK,1633,4,4q13.3-q21.1,LC:NCI-H522,-0.075,LCNCIH522,Nucleoside analog activation,Non-small cell lung,Adenocarcinoma-vpd,38.2
+DHFR,1719,5,5q11.2-q13.2,LC:NCI-H522,1.204,LCNCIH522,Methotrexate target,Non-small cell lung,Adenocarcinoma-vpd,38.2
+SLC29A1,2030,6,6p21.1,LC:NCI-H522,0.467,LCNCIH522,Nucleoside transport,Non-small cell lung,Adenocarcinoma-vpd,38.2
+RRM1,6240,11,11p15.5,LC:NCI-H522,0.815,LCNCIH522,Deoxynucleotide synthesis,Non-small cell lung,Adenocarcinoma-vpd,38.2
+TK1,7083,17,17q23.2-q25.3,LC:NCI-H522,0.244,LCNCIH522,Pyrimidine salvage,Non-small cell lung,Adenocarcinoma-vpd,38.2
+TYMS,7298,18,18p11.32,LC:NCI-H522,0.402,LCNCIH522,Primary 5-FU pathway target,Non-small cell lung,Adenocarcinoma-vpd,38.2
+TYMP,1890,22,22q13.33,LC:NCI-H522,-0.496,LCNCIH522,Fluoropyrimidine activation,Non-small cell lung,Adenocarcinoma-vpd,38.2
+DPYD,1806,1,1p22,OV:IGROV1,1.159,OVIGROV1,5-FU catabolism,Ovarian,Cystoadenocarcinoma-pd,31
+UMPS,7372,3,3q13,OV:IGROV1,0.338,OVIGROV1,Fluoropyrimidine activation,Ovarian,Cystoadenocarcinoma-pd,31
+DCK,1633,4,4q13.3-q21.1,OV:IGROV1,-0.738,OVIGROV1,Nucleoside analog activation,Ovarian,Cystoadenocarcinoma-pd,31
+DHFR,1719,5,5q11.2-q13.2,OV:IGROV1,0.016,OVIGROV1,Methotrexate target,Ovarian,Cystoadenocarcinoma-pd,31
+SLC29A1,2030,6,6p21.1,OV:IGROV1,0.447,OVIGROV1,Nucleoside transport,Ovarian,Cystoadenocarcinoma-pd,31
+RRM1,6240,11,11p15.5,OV:IGROV1,-0.715,OVIGROV1,Deoxynucleotide synthesis,Ovarian,Cystoadenocarcinoma-pd,31
+TK1,7083,17,17q23.2-q25.3,OV:IGROV1,-0.157,OVIGROV1,Pyrimidine salvage,Ovarian,Cystoadenocarcinoma-pd,31
+TYMS,7298,18,18p11.32,OV:IGROV1,0.2,OVIGROV1,Primary 5-FU pathway target,Ovarian,Cystoadenocarcinoma-pd,31
+TYMP,1890,22,22q13.33,OV:IGROV1,-0.226,OVIGROV1,Fluoropyrimidine activation,Ovarian,Cystoadenocarcinoma-pd,31
+DPYD,1806,1,1p22,OV:OVCAR-3,-0.909,OVOVCAR3,5-FU catabolism,Ovarian,Adenocarcinoma-md,34.7
+UMPS,7372,3,3q13,OV:OVCAR-3,3.245,OVOVCAR3,Fluoropyrimidine activation,Ovarian,Adenocarcinoma-md,34.7
+DCK,1633,4,4q13.3-q21.1,OV:OVCAR-3,0.472,OVOVCAR3,Nucleoside analog activation,Ovarian,Adenocarcinoma-md,34.7
+DHFR,1719,5,5q11.2-q13.2,OV:OVCAR-3,1.294,OVOVCAR3,Methotrexate target,Ovarian,Adenocarcinoma-md,34.7
+SLC29A1,2030,6,6p21.1,OV:OVCAR-3,-1.872,OVOVCAR3,Nucleoside transport,Ovarian,Adenocarcinoma-md,34.7
+RRM1,6240,11,11p15.5,OV:OVCAR-3,-0.757,OVOVCAR3,Deoxynucleotide synthesis,Ovarian,Adenocarcinoma-md,34.7
+TK1,7083,17,17q23.2-q25.3,OV:OVCAR-3,0.958,OVOVCAR3,Pyrimidine salvage,Ovarian,Adenocarcinoma-md,34.7
+TYMS,7298,18,18p11.32,OV:OVCAR-3,-0.268,OVOVCAR3,Primary 5-FU pathway target,Ovarian,Adenocarcinoma-md,34.7
+TYMP,1890,22,22q13.33,OV:OVCAR-3,-0.444,OVOVCAR3,Fluoropyrimidine activation,Ovarian,Adenocarcinoma-md,34.7
+DPYD,1806,1,1p22,OV:OVCAR-4,-1.146,OVOVCAR4,5-FU catabolism,Ovarian,Adenocarcinoma-md,41.4
+UMPS,7372,3,3q13,OV:OVCAR-4,0.906,OVOVCAR4,Fluoropyrimidine activation,Ovarian,Adenocarcinoma-md,41.4
+DCK,1633,4,4q13.3-q21.1,OV:OVCAR-4,-1.181,OVOVCAR4,Nucleoside analog activation,Ovarian,Adenocarcinoma-md,41.4
+DHFR,1719,5,5q11.2-q13.2,OV:OVCAR-4,-1.356,OVOVCAR4,Methotrexate target,Ovarian,Adenocarcinoma-md,41.4
+SLC29A1,2030,6,6p21.1,OV:OVCAR-4,-0.967,OVOVCAR4,Nucleoside transport,Ovarian,Adenocarcinoma-md,41.4
+RRM1,6240,11,11p15.5,OV:OVCAR-4,-1.171,OVOVCAR4,Deoxynucleotide synthesis,Ovarian,Adenocarcinoma-md,41.4
+TK1,7083,17,17q23.2-q25.3,OV:OVCAR-4,1.459,OVOVCAR4,Pyrimidine salvage,Ovarian,Adenocarcinoma-md,41.4
+TYMS,7298,18,18p11.32,OV:OVCAR-4,-0.722,OVOVCAR4,Primary 5-FU pathway target,Ovarian,Adenocarcinoma-md,41.4
+TYMP,1890,22,22q13.33,OV:OVCAR-4,-0.395,OVOVCAR4,Fluoropyrimidine activation,Ovarian,Adenocarcinoma-md,41.4
+DPYD,1806,1,1p22,OV:OVCAR-5,0.488,OVOVCAR5,5-FU catabolism,Ovarian,Adenocarcinoma-wd,48.8
+UMPS,7372,3,3q13,OV:OVCAR-5,-0.745,OVOVCAR5,Fluoropyrimidine activation,Ovarian,Adenocarcinoma-wd,48.8
+DCK,1633,4,4q13.3-q21.1,OV:OVCAR-5,-0.728,OVOVCAR5,Nucleoside analog activation,Ovarian,Adenocarcinoma-wd,48.8
+DHFR,1719,5,5q11.2-q13.2,OV:OVCAR-5,-0.205,OVOVCAR5,Methotrexate target,Ovarian,Adenocarcinoma-wd,48.8
+SLC29A1,2030,6,6p21.1,OV:OVCAR-5,0.009,OVOVCAR5,Nucleoside transport,Ovarian,Adenocarcinoma-wd,48.8
+RRM1,6240,11,11p15.5,OV:OVCAR-5,0.254,OVOVCAR5,Deoxynucleotide synthesis,Ovarian,Adenocarcinoma-wd,48.8
+TK1,7083,17,17q23.2-q25.3,OV:OVCAR-5,0.6,OVOVCAR5,Pyrimidine salvage,Ovarian,Adenocarcinoma-wd,48.8
+TYMS,7298,18,18p11.32,OV:OVCAR-5,0.7,OVOVCAR5,Primary 5-FU pathway target,Ovarian,Adenocarcinoma-wd,48.8
+TYMP,1890,22,22q13.33,OV:OVCAR-5,-0.319,OVOVCAR5,Fluoropyrimidine activation,Ovarian,Adenocarcinoma-wd,48.8
+DPYD,1806,1,1p22,OV:OVCAR-8,0.042,OVOVCAR8,5-FU catabolism,Ovarian,Carcinoma-ud,26.1
+UMPS,7372,3,3q13,OV:OVCAR-8,0.248,OVOVCAR8,Fluoropyrimidine activation,Ovarian,Carcinoma-ud,26.1
+DCK,1633,4,4q13.3-q21.1,OV:OVCAR-8,1.42,OVOVCAR8,Nucleoside analog activation,Ovarian,Carcinoma-ud,26.1
+DHFR,1719,5,5q11.2-q13.2,OV:OVCAR-8,0.217,OVOVCAR8,Methotrexate target,Ovarian,Carcinoma-ud,26.1
+SLC29A1,2030,6,6p21.1,OV:OVCAR-8,-0.708,OVOVCAR8,Nucleoside transport,Ovarian,Carcinoma-ud,26.1
+RRM1,6240,11,11p15.5,OV:OVCAR-8,0.096,OVOVCAR8,Deoxynucleotide synthesis,Ovarian,Carcinoma-ud,26.1
+TK1,7083,17,17q23.2-q25.3,OV:OVCAR-8,1.143,OVOVCAR8,Pyrimidine salvage,Ovarian,Carcinoma-ud,26.1
+TYMS,7298,18,18p11.32,OV:OVCAR-8,0.394,OVOVCAR8,Primary 5-FU pathway target,Ovarian,Carcinoma-ud,26.1
+TYMP,1890,22,22q13.33,OV:OVCAR-8,-0.02,OVOVCAR8,Fluoropyrimidine activation,Ovarian,Carcinoma-ud,26.1
+DPYD,1806,1,1p22,OV:SK-OV-3,1.689,OVSKOV3,5-FU catabolism,Ovarian,Adenocarcinoma-vpd,48.7
+UMPS,7372,3,3q13,OV:SK-OV-3,0.006,OVSKOV3,Fluoropyrimidine activation,Ovarian,Adenocarcinoma-vpd,48.7
+DCK,1633,4,4q13.3-q21.1,OV:SK-OV-3,0.323,OVSKOV3,Nucleoside analog activation,Ovarian,Adenocarcinoma-vpd,48.7
+DHFR,1719,5,5q11.2-q13.2,OV:SK-OV-3,0.434,OVSKOV3,Methotrexate target,Ovarian,Adenocarcinoma-vpd,48.7
+SLC29A1,2030,6,6p21.1,OV:SK-OV-3,-0.209,OVSKOV3,Nucleoside transport,Ovarian,Adenocarcinoma-vpd,48.7
+RRM1,6240,11,11p15.5,OV:SK-OV-3,0.439,OVSKOV3,Deoxynucleotide synthesis,Ovarian,Adenocarcinoma-vpd,48.7
+TK1,7083,17,17q23.2-q25.3,OV:SK-OV-3,0.091,OVSKOV3,Pyrimidine salvage,Ovarian,Adenocarcinoma-vpd,48.7
+TYMS,7298,18,18p11.32,OV:SK-OV-3,0.316,OVSKOV3,Primary 5-FU pathway target,Ovarian,Adenocarcinoma-vpd,48.7
+TYMP,1890,22,22q13.33,OV:SK-OV-3,-0.515,OVSKOV3,Fluoropyrimidine activation,Ovarian,Adenocarcinoma-vpd,48.7
+DPYD,1806,1,1p22,OV:NCI/ADR-RES,0.291,OVNCIADRRES,5-FU catabolism,Ovarian,Adenocarinoma,34
+UMPS,7372,3,3q13,OV:NCI/ADR-RES,0.065,OVNCIADRRES,Fluoropyrimidine activation,Ovarian,Adenocarinoma,34
+DCK,1633,4,4q13.3-q21.1,OV:NCI/ADR-RES,-0.227,OVNCIADRRES,Nucleoside analog activation,Ovarian,Adenocarinoma,34
+DHFR,1719,5,5q11.2-q13.2,OV:NCI/ADR-RES,-0.628,OVNCIADRRES,Methotrexate target,Ovarian,Adenocarinoma,34
+SLC29A1,2030,6,6p21.1,OV:NCI/ADR-RES,-0.426,OVNCIADRRES,Nucleoside transport,Ovarian,Adenocarinoma,34
+RRM1,6240,11,11p15.5,OV:NCI/ADR-RES,-1.139,OVNCIADRRES,Deoxynucleotide synthesis,Ovarian,Adenocarinoma,34
+TK1,7083,17,17q23.2-q25.3,OV:NCI/ADR-RES,1.517,OVNCIADRRES,Pyrimidine salvage,Ovarian,Adenocarinoma,34
+TYMS,7298,18,18p11.32,OV:NCI/ADR-RES,-0.118,OVNCIADRRES,Primary 5-FU pathway target,Ovarian,Adenocarinoma,34
+TYMP,1890,22,22q13.33,OV:NCI/ADR-RES,0.118,OVNCIADRRES,Fluoropyrimidine activation,Ovarian,Adenocarinoma,34
+DPYD,1806,1,1p22,PR:PC-3,0.417,PRPC3,5-FU catabolism,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1
+UMPS,7372,3,3q13,PR:PC-3,-0.94,PRPC3,Fluoropyrimidine activation,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1
+DCK,1633,4,4q13.3-q21.1,PR:PC-3,0.103,PRPC3,Nucleoside analog activation,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1
+DHFR,1719,5,5q11.2-q13.2,PR:PC-3,-2.33,PRPC3,Methotrexate target,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1
+SLC29A1,2030,6,6p21.1,PR:PC-3,-0.2,PRPC3,Nucleoside transport,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1
+RRM1,6240,11,11p15.5,PR:PC-3,0.317,PRPC3,Deoxynucleotide synthesis,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1
+TK1,7083,17,17q23.2-q25.3,PR:PC-3,-0.26,PRPC3,Pyrimidine salvage,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1
+TYMS,7298,18,18p11.32,PR:PC-3,-0.496,PRPC3,Primary 5-FU pathway target,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1
+TYMP,1890,22,22q13.33,PR:PC-3,-0.267,PRPC3,Fluoropyrimidine activation,Prostate,Adenocarcinoma- prostate; metastatic site: bone;,27.1
+DPYD,1806,1,1p22,PR:DU-145,-1.1,PRDU145,5-FU catabolism,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3
+UMPS,7372,3,3q13,PR:DU-145,-0.799,PRDU145,Fluoropyrimidine activation,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3
+DCK,1633,4,4q13.3-q21.1,PR:DU-145,-0.855,PRDU145,Nucleoside analog activation,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3
+DHFR,1719,5,5q11.2-q13.2,PR:DU-145,-0.275,PRDU145,Methotrexate target,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3
+SLC29A1,2030,6,6p21.1,PR:DU-145,0.318,PRDU145,Nucleoside transport,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3
+RRM1,6240,11,11p15.5,PR:DU-145,-0.678,PRDU145,Deoxynucleotide synthesis,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3
+TK1,7083,17,17q23.2-q25.3,PR:DU-145,1.067,PRDU145,Pyrimidine salvage,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3
+TYMS,7298,18,18p11.32,PR:DU-145,0.761,PRDU145,Primary 5-FU pathway target,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3
+TYMP,1890,22,22q13.33,PR:DU-145,0.445,PRDU145,Fluoropyrimidine activation,Prostate,prostate; metastatic site: brain; carcinoma (patient with metastatic carcinoma of the prostate and a 3 year history of lymphocytic leukemia.),32.3
+DPYD,1806,1,1p22,RE:786-0,-0.122,RE7860,5-FU catabolism,Renal,Adenocarcinoma,22.4
+UMPS,7372,3,3q13,RE:786-0,0.463,RE7860,Fluoropyrimidine activation,Renal,Adenocarcinoma,22.4
+DCK,1633,4,4q13.3-q21.1,RE:786-0,0.24,RE7860,Nucleoside analog activation,Renal,Adenocarcinoma,22.4
+DHFR,1719,5,5q11.2-q13.2,RE:786-0,-0.893,RE7860,Methotrexate target,Renal,Adenocarcinoma,22.4
+SLC29A1,2030,6,6p21.1,RE:786-0,-0.147,RE7860,Nucleoside transport,Renal,Adenocarcinoma,22.4
+RRM1,6240,11,11p15.5,RE:786-0,-0.315,RE7860,Deoxynucleotide synthesis,Renal,Adenocarcinoma,22.4
+TK1,7083,17,17q23.2-q25.3,RE:786-0,-0.006,RE7860,Pyrimidine salvage,Renal,Adenocarcinoma,22.4
+TYMS,7298,18,18p11.32,RE:786-0,0.75,RE7860,Primary 5-FU pathway target,Renal,Adenocarcinoma,22.4
+TYMP,1890,22,22q13.33,RE:786-0,-0.534,RE7860,Fluoropyrimidine activation,Renal,Adenocarcinoma,22.4
+DPYD,1806,1,1p22,RE:A498,-0.326,REA498,5-FU catabolism,Renal,Adenocarcinoma,66.8
+UMPS,7372,3,3q13,RE:A498,0.094,REA498,Fluoropyrimidine activation,Renal,Adenocarcinoma,66.8
+DCK,1633,4,4q13.3-q21.1,RE:A498,-1.371,REA498,Nucleoside analog activation,Renal,Adenocarcinoma,66.8
+DHFR,1719,5,5q11.2-q13.2,RE:A498,-0.125,REA498,Methotrexate target,Renal,Adenocarcinoma,66.8
+SLC29A1,2030,6,6p21.1,RE:A498,-0.86,REA498,Nucleoside transport,Renal,Adenocarcinoma,66.8
+RRM1,6240,11,11p15.5,RE:A498,0.48,REA498,Deoxynucleotide synthesis,Renal,Adenocarcinoma,66.8
+TK1,7083,17,17q23.2-q25.3,RE:A498,0.077,REA498,Pyrimidine salvage,Renal,Adenocarcinoma,66.8
+TYMS,7298,18,18p11.32,RE:A498,-1.285,REA498,Primary 5-FU pathway target,Renal,Adenocarcinoma,66.8
+TYMP,1890,22,22q13.33,RE:A498,1.163,REA498,Fluoropyrimidine activation,Renal,Adenocarcinoma,66.8
+DPYD,1806,1,1p22,RE:ACHN,0.221,REACHN,5-FU catabolism,Renal,Renal cell carcinoma-p/md,27.5
+UMPS,7372,3,3q13,RE:ACHN,-1.001,REACHN,Fluoropyrimidine activation,Renal,Renal cell carcinoma-p/md,27.5
+DCK,1633,4,4q13.3-q21.1,RE:ACHN,-0.888,REACHN,Nucleoside analog activation,Renal,Renal cell carcinoma-p/md,27.5
+DHFR,1719,5,5q11.2-q13.2,RE:ACHN,-0.868,REACHN,Methotrexate target,Renal,Renal cell carcinoma-p/md,27.5
+SLC29A1,2030,6,6p21.1,RE:ACHN,-0.035,REACHN,Nucleoside transport,Renal,Renal cell carcinoma-p/md,27.5
+RRM1,6240,11,11p15.5,RE:ACHN,-2.006,REACHN,Deoxynucleotide synthesis,Renal,Renal cell carcinoma-p/md,27.5
+TK1,7083,17,17q23.2-q25.3,RE:ACHN,0.437,REACHN,Pyrimidine salvage,Renal,Renal cell carcinoma-p/md,27.5
+TYMS,7298,18,18p11.32,RE:ACHN,-0.451,REACHN,Primary 5-FU pathway target,Renal,Renal cell carcinoma-p/md,27.5
+TYMP,1890,22,22q13.33,RE:ACHN,-0.33,REACHN,Fluoropyrimidine activation,Renal,Renal cell carcinoma-p/md,27.5
+DPYD,1806,1,1p22,RE:CAKI-1,0.14,RECAKI1,5-FU catabolism,Renal,Clear cell carcinoma,39
+UMPS,7372,3,3q13,RE:CAKI-1,-0.557,RECAKI1,Fluoropyrimidine activation,Renal,Clear cell carcinoma,39
+DCK,1633,4,4q13.3-q21.1,RE:CAKI-1,0.053,RECAKI1,Nucleoside analog activation,Renal,Clear cell carcinoma,39
+DHFR,1719,5,5q11.2-q13.2,RE:CAKI-1,-0.431,RECAKI1,Methotrexate target,Renal,Clear cell carcinoma,39
+SLC29A1,2030,6,6p21.1,RE:CAKI-1,0.207,RECAKI1,Nucleoside transport,Renal,Clear cell carcinoma,39
+RRM1,6240,11,11p15.5,RE:CAKI-1,-0.216,RECAKI1,Deoxynucleotide synthesis,Renal,Clear cell carcinoma,39
+TK1,7083,17,17q23.2-q25.3,RE:CAKI-1,1.322,RECAKI1,Pyrimidine salvage,Renal,Clear cell carcinoma,39
+TYMS,7298,18,18p11.32,RE:CAKI-1,0.341,RECAKI1,Primary 5-FU pathway target,Renal,Clear cell carcinoma,39
+TYMP,1890,22,22q13.33,RE:CAKI-1,-0.636,RECAKI1,Fluoropyrimidine activation,Renal,Clear cell carcinoma,39
+DPYD,1806,1,1p22,RE:RXF 393,0.601,RERXF393,5-FU catabolism,Renal,hypernephroma-pd,62.9
+UMPS,7372,3,3q13,RE:RXF 393,-1.834,RERXF393,Fluoropyrimidine activation,Renal,hypernephroma-pd,62.9
+DCK,1633,4,4q13.3-q21.1,RE:RXF 393,-1.67,RERXF393,Nucleoside analog activation,Renal,hypernephroma-pd,62.9
+DHFR,1719,5,5q11.2-q13.2,RE:RXF 393,-0.908,RERXF393,Methotrexate target,Renal,hypernephroma-pd,62.9
+SLC29A1,2030,6,6p21.1,RE:RXF 393,-0.784,RERXF393,Nucleoside transport,Renal,hypernephroma-pd,62.9
+RRM1,6240,11,11p15.5,RE:RXF 393,-0.68,RERXF393,Deoxynucleotide synthesis,Renal,hypernephroma-pd,62.9
+TK1,7083,17,17q23.2-q25.3,RE:RXF 393,-1.238,RERXF393,Pyrimidine salvage,Renal,hypernephroma-pd,62.9
+TYMS,7298,18,18p11.32,RE:RXF 393,-0.48,RERXF393,Primary 5-FU pathway target,Renal,hypernephroma-pd,62.9
+TYMP,1890,22,22q13.33,RE:RXF 393,2.409,RERXF393,Fluoropyrimidine activation,Renal,hypernephroma-pd,62.9
+DPYD,1806,1,1p22,RE:SN12C,-0.032,RESN12C,5-FU catabolism,Renal,Renal cell carcinoma-pd,29.5
+UMPS,7372,3,3q13,RE:SN12C,0.142,RESN12C,Fluoropyrimidine activation,Renal,Renal cell carcinoma-pd,29.5
+DCK,1633,4,4q13.3-q21.1,RE:SN12C,0.411,RESN12C,Nucleoside analog activation,Renal,Renal cell carcinoma-pd,29.5
+DHFR,1719,5,5q11.2-q13.2,RE:SN12C,-0.584,RESN12C,Methotrexate target,Renal,Renal cell carcinoma-pd,29.5
+SLC29A1,2030,6,6p21.1,RE:SN12C,0.768,RESN12C,Nucleoside transport,Renal,Renal cell carcinoma-pd,29.5
+RRM1,6240,11,11p15.5,RE:SN12C,0.619,RESN12C,Deoxynucleotide synthesis,Renal,Renal cell carcinoma-pd,29.5
+TK1,7083,17,17q23.2-q25.3,RE:SN12C,0.637,RESN12C,Pyrimidine salvage,Renal,Renal cell carcinoma-pd,29.5
+TYMS,7298,18,18p11.32,RE:SN12C,1.344,RESN12C,Primary 5-FU pathway target,Renal,Renal cell carcinoma-pd,29.5
+TYMP,1890,22,22q13.33,RE:SN12C,-0.596,RESN12C,Fluoropyrimidine activation,Renal,Renal cell carcinoma-pd,29.5
+DPYD,1806,1,1p22,RE:TK-10,-0.276,RETK10,5-FU catabolism,Renal,Renal Spindle cell carcinoma,51.3
+UMPS,7372,3,3q13,RE:TK-10,0.932,RETK10,Fluoropyrimidine activation,Renal,Renal Spindle cell carcinoma,51.3
+DCK,1633,4,4q13.3-q21.1,RE:TK-10,-0.367,RETK10,Nucleoside analog activation,Renal,Renal Spindle cell carcinoma,51.3
+DHFR,1719,5,5q11.2-q13.2,RE:TK-10,0.527,RETK10,Methotrexate target,Renal,Renal Spindle cell carcinoma,51.3
+SLC29A1,2030,6,6p21.1,RE:TK-10,0.467,RETK10,Nucleoside transport,Renal,Renal Spindle cell carcinoma,51.3
+RRM1,6240,11,11p15.5,RE:TK-10,-0.596,RETK10,Deoxynucleotide synthesis,Renal,Renal Spindle cell carcinoma,51.3
+TK1,7083,17,17q23.2-q25.3,RE:TK-10,1.405,RETK10,Pyrimidine salvage,Renal,Renal Spindle cell carcinoma,51.3
+TYMS,7298,18,18p11.32,RE:TK-10,0.727,RETK10,Primary 5-FU pathway target,Renal,Renal Spindle cell carcinoma,51.3
+TYMP,1890,22,22q13.33,RE:TK-10,1.0,RETK10,Fluoropyrimidine activation,Renal,Renal Spindle cell carcinoma,51.3
+DPYD,1806,1,1p22,RE:UO-31,0.617,REUO31,5-FU catabolism,Renal,Renal cell carcinoma-vpd,41.7
+UMPS,7372,3,3q13,RE:UO-31,0.664,REUO31,Fluoropyrimidine activation,Renal,Renal cell carcinoma-vpd,41.7
+DCK,1633,4,4q13.3-q21.1,RE:UO-31,-0.568,REUO31,Nucleoside analog activation,Renal,Renal cell carcinoma-vpd,41.7
+DHFR,1719,5,5q11.2-q13.2,RE:UO-31,-0.35,REUO31,Methotrexate target,Renal,Renal cell carcinoma-vpd,41.7
+SLC29A1,2030,6,6p21.1,RE:UO-31,0.259,REUO31,Nucleoside transport,Renal,Renal cell carcinoma-vpd,41.7
+RRM1,6240,11,11p15.5,RE:UO-31,0.725,REUO31,Deoxynucleotide synthesis,Renal,Renal cell carcinoma-vpd,41.7
+TK1,7083,17,17q23.2-q25.3,RE:UO-31,-0.672,REUO31,Pyrimidine salvage,Renal,Renal cell carcinoma-vpd,41.7
+TYMS,7298,18,18p11.32,RE:UO-31,0.045,REUO31,Primary 5-FU pathway target,Renal,Renal cell carcinoma-vpd,41.7
+TYMP,1890,22,22q13.33,RE:UO-31,-0.682,REUO31,Fluoropyrimidine activation,Renal,Renal cell carcinoma-vpd,41.7
